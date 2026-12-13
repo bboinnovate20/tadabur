@@ -1,0 +1,1 @@
+flutter build appbundle --release --dart-define-from-file=sync.json --dart-define-from-file=quranlab.json --dart-define-from-file=search.json

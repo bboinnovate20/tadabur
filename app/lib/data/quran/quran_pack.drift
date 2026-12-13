@@ -1,0 +1,215 @@
+-- Mirrors catalog/catalog/schema.sql (the tables the app reads). The pack is opened
+-- read-only; these declarations only give drift the types. Keep in sync with the catalog.
+
+CREATE TABLE pack_meta (
+    "key"  TEXT NOT NULL PRIMARY KEY,
+    value  TEXT NOT NULL
+);
+
+CREATE TABLE source (
+    source_id      TEXT NOT NULL PRIMARY KEY,
+    provider       TEXT NOT NULL,
+    edition        TEXT NOT NULL,
+    sha256         TEXT NOT NULL,
+    retrieval_url  TEXT NOT NULL,
+    retrieved_at   TEXT NOT NULL,
+    licence        TEXT NOT NULL,
+    licence_url    TEXT NOT NULL,
+    permitted_uses TEXT NOT NULL,
+    attribution    TEXT NOT NULL
+);
+
+CREATE TABLE surah (
+    surah            INTEGER NOT NULL PRIMARY KEY,
+    name_ar          TEXT NOT NULL,
+    name_translit    TEXT NOT NULL,
+    name_en          TEXT NOT NULL,
+    revelation_place TEXT NOT NULL,
+    revelation_order INTEGER NOT NULL,
+    ayah_count       INTEGER NOT NULL,
+    source_id        TEXT NOT NULL
+);
+
+CREATE TABLE ayah (
+    ayah_id        INTEGER NOT NULL PRIMARY KEY,
+    surah          INTEGER NOT NULL,
+    ayah           INTEGER NOT NULL,
+    text_uthmani   TEXT NOT NULL,
+    bismillah      TEXT,
+    juz            INTEGER NOT NULL,
+    hizb_quarter   INTEGER NOT NULL,
+    manzil         INTEGER NOT NULL,
+    ruku           INTEGER NOT NULL,
+    page           INTEGER NOT NULL,
+    sajdah         TEXT,
+    text_source_id TEXT NOT NULL,
+    meta_source_id TEXT NOT NULL
+);
+
+CREATE TABLE translation (
+    translation_id TEXT NOT NULL,
+    ayah_id        INTEGER NOT NULL,
+    text_raw       TEXT NOT NULL,
+    text_plain     TEXT NOT NULL,
+    footnotes      TEXT NOT NULL,
+    source_id      TEXT NOT NULL,
+    PRIMARY KEY (translation_id, ayah_id)
+) WITHOUT ROWID;
+
+CREATE TABLE recitation (
+    reciter_id  TEXT NOT NULL,
+    ayah_id     INTEGER NOT NULL,
+    url         TEXT NOT NULL,
+    duration_ms INTEGER NOT NULL,
+    source_id   TEXT NOT NULL,
+    PRIMARY KEY (reciter_id, ayah_id)
+) WITHOUT ROWID;
+
+-- Transliteration (QUL): each ayah, and each word (position as in mushaf_word).
+CREATE TABLE transliteration (
+    ayah_id   INTEGER NOT NULL PRIMARY KEY,
+    text      TEXT NOT NULL,
+    source_id TEXT NOT NULL
+);
+CREATE TABLE word_transliteration (
+    ayah_id   INTEGER NOT NULL,
+    position  INTEGER NOT NULL,
+    text      TEXT NOT NULL,
+    PRIMARY KEY (ayah_id, position)
+) WITHOUT ROWID;
+
+transliterationOfSurah(:surah AS INTEGER):
+  SELECT t.ayah_id, t.text FROM transliteration t
+  JOIN ayah a ON a.ayah_id = t.ayah_id WHERE a.surah = :surah;
+
+surahs: SELECT * FROM surah ORDER BY surah;
+
+ayatOfSurah(:translation AS TEXT, :surah AS INTEGER):
+  SELECT a.**, t.text_plain AS translation
+  FROM ayah a LEFT JOIN translation t
+    ON t.ayah_id = a.ayah_id AND t.translation_id = :translation
+  WHERE a.surah = :surah ORDER BY a.ayah;
+
+CREATE TABLE tajweed_rule (
+    rule_id INTEGER NOT NULL PRIMARY KEY,
+    name    TEXT NOT NULL
+);
+
+-- Quran Foundation's tajweed rules on a script's text: "start:end:rule_id" items.
+CREATE TABLE tajweed (
+    script_id TEXT NOT NULL,
+    ayah_id   INTEGER NOT NULL,
+    spans     TEXT NOT NULL,
+    source_id TEXT NOT NULL,
+    PRIMARY KEY (script_id, ayah_id)
+) WITHOUT ROWID;
+
+tajweedRules: SELECT * FROM tajweed_rule;
+
+tajweedOfSurah(:script AS TEXT, :surah AS INTEGER):
+  SELECT j.ayah_id, j.spans FROM tajweed j JOIN ayah a ON a.ayah_id = j.ayah_id
+  WHERE j.script_id = :script AND a.surah = :surah;
+
+-- One script's text for every ayah in the pack (empty when the pack predates it).
+scriptTexts(:script AS TEXT):
+  SELECT ayah_id, text FROM ayah_text WHERE script_id = :script;
+
+ayahRef(:id AS INTEGER): SELECT * FROM ayah WHERE ayah_id = :id;
+
+ayahAt(:surah AS INTEGER, :ayah AS INTEGER): SELECT * FROM ayah WHERE surah = :surah AND ayah = :ayah;
+
+-- The first ayah of each juz and of each page.
+juzStarts: SELECT * FROM ayah
+  WHERE ayah_id IN (SELECT MIN(ayah_id) FROM ayah GROUP BY juz) ORDER BY ayah_id;
+
+pageStarts: SELECT * FROM ayah
+  WHERE ayah_id IN (SELECT MIN(ayah_id) FROM ayah GROUP BY page) ORDER BY ayah_id;
+
+recitationsOfSurah(:reciter AS TEXT, :surah AS INTEGER):
+  SELECT r.ayah_id, r.url, r.duration_ms FROM recitation r
+  JOIN ayah a ON a.ayah_id = r.ayah_id
+  WHERE r.reciter_id = :reciter AND a.surah = :surah ORDER BY a.ayah;
+
+-- Mushaf page view (DigitalKhatt 1441, mushaf_id 'dk-1441').
+CREATE TABLE mushaf_line (
+    mushaf_id TEXT NOT NULL,
+    page      INTEGER NOT NULL,
+    line      INTEGER NOT NULL,
+    text      TEXT NOT NULL,
+    PRIMARY KEY (mushaf_id, page, line)
+) WITHOUT ROWID;
+
+CREATE TABLE mushaf_ayah (
+    mushaf_id TEXT NOT NULL,
+    ayah_id   INTEGER NOT NULL,
+    page      INTEGER NOT NULL,
+    line      INTEGER NOT NULL,
+    PRIMARY KEY (mushaf_id, ayah_id)
+) WITHOUT ROWID;
+
+mushafLines(:page AS INTEGER):
+  SELECT text FROM mushaf_line WHERE mushaf_id = 'dk-1441' AND page = :page ORDER BY line;
+
+-- Where each ayah of a surah starts in the 1441 mushaf (page and line), and
+-- the first ayah of the next surah: enough to tell where each page ends.
+ayahPagesOfSurah(:surah AS INTEGER):
+  SELECT a.surah, a.ayah, m.page, m.line FROM ayah a
+  JOIN mushaf_ayah m ON m.ayah_id = a.ayah_id AND m.mushaf_id = 'dk-1441'
+  WHERE a.surah = :surah OR (a.surah = :surah + 1 AND a.ayah = 1)
+  ORDER BY a.ayah_id;
+
+-- The 1441 page an ayah starts on.
+mushafPageOf(:ayah AS INTEGER):
+  SELECT page FROM mushaf_ayah WHERE mushaf_id = 'dk-1441' AND ayah_id = :ayah;
+
+-- The ayah at the top of a page: one already running from an earlier page, or
+-- the first that starts on it.
+mushafTopAyah(:page AS INTEGER):
+  SELECT a.* FROM ayah a WHERE a.ayah_id = COALESCE(
+    (SELECT MIN(ayah_id) FROM mushaf_ayah
+       WHERE mushaf_id = 'dk-1441' AND page = :page AND line <= 2),
+    (SELECT MAX(ayah_id) FROM mushaf_ayah WHERE mushaf_id = 'dk-1441' AND page <= :page));
+
+CREATE TABLE mushaf_word (
+    mushaf_id        TEXT NOT NULL,
+    word_id          INTEGER NOT NULL,
+    ayah_id          INTEGER NOT NULL,
+    position         INTEGER NOT NULL,
+    char_type        TEXT NOT NULL,
+    text             TEXT NOT NULL,
+    glyph            TEXT NOT NULL,
+    page             INTEGER NOT NULL,
+    line             INTEGER NOT NULL,
+    position_in_line INTEGER NOT NULL,
+    PRIMARY KEY (mushaf_id, word_id)
+) WITHOUT ROWID;
+
+-- Words of a run of ayat in reading order, with their ayah-end signs (a Quran
+-- passage inside a daily dua is a range of these).
+wordsOfAyat(:from AS INTEGER, :to AS INTEGER):
+  SELECT ayah_id, position, char_type, text FROM mushaf_word
+  WHERE mushaf_id = 'qcf-v1' AND ayah_id BETWEEN :from AND :to
+  ORDER BY ayah_id, position;
+
+CREATE TABLE ayah_text (
+    script_id TEXT NOT NULL,
+    ayah_id   INTEGER NOT NULL,
+    text      TEXT NOT NULL,
+    bismillah TEXT,
+    PRIMARY KEY (script_id, ayah_id)
+) WITHOUT ROWID;
+
+-- Everything search needs, once: Uthmani text, the plain (no diacritics)
+-- script and the Saheeh International translation.
+searchCorpus:
+  SELECT a.ayah_id, a.surah, a.ayah, a.text_uthmani,
+         c.text AS clean, t.text_plain AS translation
+  FROM ayah a
+  JOIN ayah_text c ON c.ayah_id = a.ayah_id AND c.script_id = 'clean'
+  LEFT JOIN translation t ON t.ayah_id = a.ayah_id AND t.translation_id = 'saheeh'
+  ORDER BY a.ayah_id;
+
+-- The surah of the last ayah on a page (one starting on it, or running on to it).
+mushafLastSurah(:page AS INTEGER):
+  SELECT a.surah FROM ayah a WHERE a.ayah_id =
+    (SELECT MAX(ayah_id) FROM mushaf_ayah WHERE mushaf_id = 'dk-1441' AND page <= :page);

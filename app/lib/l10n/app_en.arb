@@ -1,0 +1,1851 @@
+{
+  "accountKeepTitle": "Keep your goals and bookmarks",
+  "accountKeepBody": "Sign in to keep them on any phone.",
+  "accountGoogle": "Continue with Google",
+  "accountNotNow": "Not now",
+  "accountSignInFailed": "Couldn't sign in. Try again.",
+  "accountTitle": "Account",
+  "accountSignIn": "Sign in",
+  "accountSynced": "Synced",
+  "accountSyncing": "Syncing…",
+  "accountSyncFailed": "Couldn't sync. Trying again soon.",
+  "accountSyncNow": "Sync now",
+  "accountSignOut": "Sign out",
+  "accountDelete": "Delete my synced data",
+  "accountDeleteTitle": "Delete your synced data?",
+  "accountDeleteBody": "Your goals, bookmarks and reading are removed from your account. This phone keeps its own.",
+  "accountDeleteConfirm": "Delete",
+  "@@locale": "en",
+  "appTitle": "Tadabr",
+  "@appTitle": {
+    "description": "App name shown in the task switcher."
+  },
+  "tabHome": "Home",
+  "tabQuran": "Quran",
+  "tabHadith": "Hadith",
+  "tabCommunity": "Community",
+  "onbContinue": "Continue",
+  "onbSkip": "Skip",
+  "onbBack": "Back",
+  "onbNotNow": "Not now",
+  "onbMaybeLater": "Maybe later",
+  "onbWelcomeTagline": "A little deen every day. Reflect on it, and grow with the people you love.",
+  "onbWelcomeBegin": "Bismillah, let's begin",
+  "onbWelcomeHaveAccount": "I already have an account",
+  "onbAccountsLater": "Signing in comes in a later update.",
+  "onbNameGuide": "Assalamu alaikum! I'm here to help you build a little daily habit of deen. What should I call you?",
+  "onbNameLabel": "What's your name?",
+  "onbNamePlaceholder": "Your name",
+  "onbNameHint": "Only used to greet you.",
+  "onbMeaningLabel": "MEANING",
+  "onbMeaningBearers": "RIGHTEOUS PEOPLE WHO CARRIED IT",
+  "onbMeaningReviewedSources": "{count, plural, =1{Checked against 1 source} other{Checked against {count} sources}}",
+  "@onbMeaningReviewedSources": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onbLevelTitle": "Where are you with the Quran right now?",
+  "onbLevelJustStarting": "Just starting",
+  "onbLevelLearningToRead": "Learning to read",
+  "onbLevelReadSometimes": "I read sometimes",
+  "onbLevelReadEveryDay": "I read every day",
+  "onbLevelMemorising": "I'm memorising",
+  "onbLevelRevisingHifz": "Revising my hifz",
+  "onbGoalsTitle": "What would you like to grow in?",
+  "onbGoalsChosen": "{count, plural, =0{No goals chosen} =1{1 goal chosen} other{{count} goals chosen}}",
+  "@onbGoalsChosen": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onbGoalsContinue": "{count, plural, =0{Pick at least one} =1{Continue with 1 goal} other{Continue with {count} goals}}",
+  "@onbGoalsContinue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onbGoalReadQuran": "Read Quran every day",
+  "onbGoalReadQuranSub": "A page, or just a few ayat",
+  "onbGoalAdhkar": "Morning and evening adhkar",
+  "onbGoalAdhkarSub": "From Hisn al-Muslim",
+  "onbGoalHadith": "A hadith a day",
+  "onbGoalHadithSub": "Sahih Bukhari, Sahih Muslim, etc",
+  "onbGoalMemorise": "Memorise Quran",
+  "onbGoalMemoriseSub": "Small sections, with revision first",
+  "onbGoalSunnah": "Sunnah routines",
+  "onbGoalSunnahSub": "Before sleep, leaving home, and more",
+  "onbTimeTitle": "How much Quran each day?",
+  "onbTimeUnit": "min a day",
+  "onbTimeContinue": "I'll do {duration}",
+  "@onbTimeContinue": {
+    "placeholders": {
+      "duration": {
+        "type": "String",
+        "example": "15 minutes"
+      }
+    }
+  },
+  "onbGoalKindPages": "Pages",
+  "onbGoalKindKhatm": "Khatm",
+  "onbGoalKindTime": "Time",
+  "onbPagesUnit": "{count, plural, =1{page a day} other{pages a day}}",
+  "@onbPagesUnit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onbKhatmUnit": "days",
+  "onbKhatmPace": "{count, plural, =1{1 page a day} other{{count} pages a day}}",
+  "@onbKhatmPace": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onbGoalPagesLabel": "{count, plural, =1{1 page a day} other{{count} pages a day}}",
+  "@onbGoalPagesLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onbGoalKhatmLabel": "a khatm in {count} days",
+  "@onbGoalKhatmLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onbIntentKhatm": "A khatm in {count} days",
+  "@onbIntentKhatm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onbDurationMinutes": "{count, plural, =1{1 minute} other{{count} minutes}}",
+  "@onbDurationMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onbDurationHours": "{count, plural, =1{1 hour} other{{count} hours}}",
+  "@onbDurationHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onbDurationHoursAndHalf": "{whole}½ hours",
+  "@onbDurationHoursAndHalf": {
+    "placeholders": {
+      "whole": {
+        "type": "int"
+      }
+    }
+  },
+  "onbTaskTitle": "Your first task",
+  "onbTaskPill": "Read {count} ayat",
+  "@onbTaskPill": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onbTaskReciter": "Mahmoud Khalil al-Husary",
+  "onbTaskRead": "I've read it",
+  "onbTaskLater": "Do this later",
+  "onbAudioLater": "Recitation audio comes in a later update.",
+  "onbRemindTitle": "When should I remind you?",
+  "onbRemindFajr": "After Fajr",
+  "onbRemindModePrayers": "After each prayer",
+  "onbRemindModeCustom": "At times I choose",
+  "onbPrayerFajr": "Fajr",
+  "onbPrayerDhuhr": "Dhuhr",
+  "onbPrayerAsr": "Asr",
+  "onbPrayerMaghrib": "Maghrib",
+  "onbPrayerIsha": "Isha",
+  "onbRemindSelectPrompt": "Select when you'd like a reminder.",
+  "onbRemindPickOne": "Pick at least one to get reminders.",
+  "onbRemindAddTime": "Add a time",
+  "onbRemindRemoveTime": "Remove {time}",
+  "@onbRemindRemoveTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "onbRemindNudge": "Nudge me again 30 minutes later",
+  "onbRemindNudgeSub": "Only if today's goals aren't done yet",
+  "onbRemindAllow": "Allow notifications",
+  "onbTogetherTitle": "Grow together?",
+  "onbCircleStart": "Start a circle",
+  "onbCircleStartSub": "Pick a shared goal, and invite people with a link.",
+  "onbCircleJoin": "Join with a code",
+  "onbCircleJoinButton": "Join circle",
+  "onbCirclePrivacy": "Only people in a circle can see and respond to what you share there.",
+  "onbIntentTitle": "Before we begin, set your intention",
+  "onbIntentMinutes": "{duration} a day",
+  "@onbIntentMinutes": {
+    "placeholders": {
+      "duration": {
+        "type": "String",
+        "example": "15 minutes"
+      }
+    }
+  },
+  "onbIntentCommit": "I'm committed, insha'Allah",
+  "onbIntentHold": "Press and hold",
+  "onbIntentHolding": "Keep holding…",
+  "onbIntentSet": "Your intention is set",
+  "onbBadgeEarned": "Niyyah badge earned",
+  "onbAllSetTitle": "You're all set, {name}",
+  "@onbAllSetTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "onbAllSetIntro": "Here's your plan for today. Small and steady, insha'Allah.",
+  "onbPlanQuran": "Read Quran",
+  "onbPlanQuranDone": "{passage} · done",
+  "@onbPlanQuranDone": {
+    "placeholders": {
+      "passage": {
+        "type": "String"
+      }
+    }
+  },
+  "onbPlanAdhkar": "Morning adhkar",
+  "onbPlanHadith": "A hadith",
+  "onbPlanHadithSub": "One short hadith",
+  "onbPlanMemorise": "Memorise",
+  "onbPlanMemoriseSub": "Choose a method when you start",
+  "onbPlanSunnah": "Sunnah routines",
+  "onbPlanSunnahSub": "Before sleep",
+  "onbStartDay": "Start my day",
+  "homeGreeting": "Assalamu alaikum, {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeGreetingNoName": "Assalamu alaikum",
+  "homeDate": "{date} · {hijri}",
+  "@homeDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "hijri": {
+        "type": "String"
+      }
+    }
+  },
+  "hijriDate": "{day} {month, select, m1{Muharram} m2{Safar} m3{Rabi al-Awwal} m4{Rabi al-Akhir} m5{Jumada al-Ula} m6{Jumada al-Akhirah} m7{Rajab} m8{Shaban} m9{Ramadan} m10{Shawwal} m11{Dhu al-Qadah} m12{Dhu al-Hijjah} other{}}",
+  "@hijriDate": {
+    "description": "A Hijri (Umm al-Qura) date, e.g. 6 Jumada al-Akhirah. month is m1..m12.",
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "homeNextPrayer": "Next prayer",
+  "homePrayerAt": "{prayer} at {time}",
+  "@homePrayerAt": {
+    "placeholders": {
+      "prayer": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "homeIn": "in {duration}",
+  "@homeIn": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "homeHoursMinutes": "{h}h {m}m",
+  "@homeHoursMinutes": {
+    "placeholders": {
+      "h": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "homeMinutes": "{m}m",
+  "@homeMinutes": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "homePrayerTimes": "Prayer times",
+  "homePrayerMethod": "Muslim World League",
+  "homeSetLocation": "Set location",
+  "homeDuas": "Duas",
+  "homeQibla": "Qibla",
+  "homeTasbih": "Tasbih",
+  "homeNotes": "Notes",
+  "homeMemorise": "Memorise",
+  "homeToday": "Today",
+  "homeDoneCount": "{done} of {total} done",
+  "@homeDoneCount": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeStreak": "{count, plural, =0{Streak} other{{count}-day streak}}",
+  "@homeStreak": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeStreakTotal": "{count, plural, =1{1 day in total} other{{count} days in total}}",
+  "@homeStreakTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quranTitle": "Quran",
+  "quranContinue": "Continue reading",
+  "ribbonTitle": "Ribbon",
+  "ribbonPlace": "Place ribbon",
+  "ribbonRemove": "Remove ribbon",
+  "ribbonPage": "{surah} · Page {page}",
+  "@ribbonPage": {
+    "placeholders": {
+      "surah": {
+        "type": "String"
+      },
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "ribbonAyah": "{surah} · Ayah {ayah}",
+  "@ribbonAyah": {
+    "placeholders": {
+      "surah": {
+        "type": "String"
+      },
+      "ayah": {
+        "type": "int"
+      }
+    }
+  },
+  "quranAyahOf": "Ayah {ayah} of {count}",
+  "@quranAyahOf": {
+    "placeholders": {
+      "ayah": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quranYourReciter": "Your reciter",
+  "quranMurattal": "Murattal",
+  "quranSurah": "Surah",
+  "quranJuz": "Juz",
+  "quranPages": "Pages",
+  "quranAllSurahs": "All surahs ({count})",
+  "@quranAllSurahs": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quranAyahCount": "{count, plural, =1{1 ayah} other{{count} ayahs}}",
+  "@quranAyahCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quranAllJuz": "All juz ({count})",
+  "@quranAllJuz": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quranJuzN": "Juz {n}",
+  "@quranJuzN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "quranPageN": "Page {n}",
+  "@quranPageN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "quranStarts": "Starts {surah} {ref} · page {page}",
+  "@quranStarts": {
+    "placeholders": {
+      "surah": {
+        "type": "String"
+      },
+      "ref": {
+        "type": "String"
+      },
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "quranPagesCount": "{count} pages · Madinah mushaf",
+  "@quranPagesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quranGoToPage": "Go to page",
+  "quranGo": "Go",
+  "quranDownloadProgress": "{done} of {total} MB",
+  "@quranDownloadProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "quranDownloadFailed": "Couldn't download",
+  "quranTryAgain": "Try again",
+  "quranBookmarks": "Bookmarks",
+  "readerSurahMeta": "{name} · {count, plural, =1{1 ayah} other{{count} ayahs}}",
+  "@readerSurahMeta": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "readerPlay": "Play",
+  "readerSave": "Save",
+  "readerSaved": "Saved",
+  "readerTafsir": "Tafsir",
+  "readerReflect": "Reflect",
+  "readerCopy": "Copy",
+  "readerCopied": "Copied",
+  "readerTranslation": "Translation",
+  "readerFontSize": "Font size",
+  "readerCopyText": "Copy text",
+  "readerSettings": "Reading settings",
+  "readerDone": "Done",
+  "readerShowTranslation": "Show translation",
+  "readerTajweed": "Tajweed",
+  "readerTajweedColours": "Tajweed colours",
+  "readerColourKey": "Colour key",
+  "readerTextSize": "Text size",
+  "readerArabic": "Arabic",
+  "readerTheme": "Theme",
+  "readerLight": "Light",
+  "readerSepia": "Sepia",
+  "readerDark": "Dark",
+  "readerReset": "Reset to default",
+  "readerSettingsButton": "Reading settings",
+  "goToTitle": "Go to",
+  "goToCancel": "Cancel",
+  "goToSurahAyah": "Surah & ayah",
+  "goToAyah": "Ayah",
+  "goToButton": "Go to {ref}",
+  "@goToButton": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
+  "goToInfo": "{ref} · page {page} · Juz {juz}",
+  "@goToInfo": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      },
+      "page": {
+        "type": "int"
+      },
+      "juz": {
+        "type": "int"
+      }
+    }
+  },
+  "bookmarksAll": "All · {n}",
+  "@bookmarksAll": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "bookmarksAyahs": "Ayahs · {n}",
+  "@bookmarksAyahs": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "bookmarksPages": "Pages · {n}",
+  "@bookmarksPages": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "bookmarksHadithDuas": "Hadith & duas · {n}",
+  "@bookmarksHadithDuas": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "bookmarksSavedToday": "Saved today",
+  "bookmarksSavedYesterday": "Saved yesterday",
+  "bookmarksSavedOn": "Saved {date}",
+  "@bookmarksSavedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "bookmarksRemove": "Remove",
+  "tafsirMeaning": "Meaning",
+  "tafsirTitle": "Tafsir Ibn Kathir",
+  "tafsirHeading": "{name} · {range}",
+  "@tafsirHeading": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "tafsirCredit": "Quran Foundation",
+  "tafsirKeyPoints": "Key points",
+  "tafsirKeyPointSource": "{name} · {range}",
+  "@tafsirKeyPointSource": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "tafsirMyReflection": "My reflection",
+  "tafsirWriteReflection": "Write a reflection",
+  "tafsirAddKeyPoint": "Add to key points",
+  "tafsirRemove": "Remove",
+  "audioNowPlaying": "Now playing",
+  "audioSpeed": "{speed}×",
+  "@audioSpeed": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "audioAyahOf": "Ayah {ayah} of {count}",
+  "@audioAyahOf": {
+    "placeholders": {
+      "ayah": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "audioPause": "Pause",
+  "audioPrevious": "Previous ayah",
+  "audioNext": "Next ayah",
+  "audioClose": "Close",
+  "mushafPageJuz": "Page {page} · Juz {juz}",
+  "@mushafPageJuz": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "juz": {
+        "type": "int"
+      }
+    }
+  },
+  "mushafPageOf": "Page {page} of {total}",
+  "@mushafPageOf": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "mushafSurahN": "Surah {n} · {name}",
+  "@mushafSurahN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mushafViewPage": "Page",
+  "mushafViewAyah": "Ayah",
+  "mushafColourKey": "Tajweed colours",
+  "mushafFullScreen": "Full screen",
+  "mushafExitFullScreen": "Exit full screen",
+  "mushafPlayPage": "Play page {page}",
+  "@mushafPlayPage": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "mushafBookmarkPage": "Save page",
+  "mushafPrinting": "Madinah mushaf, 1441 printing by DigitalKhatt",
+  "tajweedGhunnah": "Ghunnah, ikhfāʾ",
+  "tajweedGhunnahSub": "Nasal sound; hidden or merged noon and meem",
+  "tajweedQuranFoundation": "Rules: Quran Foundation (quran.com)",
+  "tajweedTafkhim": "Tafkhīm",
+  "tajweedTafkhimSub": "Heavy letters",
+  "tajweedQalqalah": "Qalqalah",
+  "tajweedQalqalahSub": "Echo on ق ط ب ج د with sukun",
+  "tajweedSilent": "Not pronounced",
+  "tajweedSilentSub": "Silent letters, and letters merged without ghunnah",
+  "tajweedMadd2": "Madd, 2 counts",
+  "tajweedMadd2Sub": "Natural lengthening",
+  "tajweedMadd246": "Madd, 2 · 4 · 6",
+  "tajweedMadd246Sub": "Permissible lengthening",
+  "tajweedMadd45": "Madd, 4–5",
+  "tajweedMadd45Sub": "Obligatory connected lengthening",
+  "tajweedMadd6": "Madd, 6 counts",
+  "tajweedMadd6Sub": "Necessary lengthening",
+  "readerView": "View",
+  "readerViewAyah": "Ayah by ayah",
+  "readerViewPage": "Mushaf page",
+  "mushafTajweed": "Tajweed",
+  "readerShare": "Share",
+  "tafsirShamela": "Read in Shamela",
+  "discoverTitle": "Did you know?",
+  "readerTutorial": "Tap an ayah for options",
+  "readerTutorialDone": "Got it",
+  "quranReciter": "Reciter",
+  "searchHint": "Search words in the Quran",
+  "searchRecent": "Recent searches",
+  "searchTry": "Try",
+  "searchTryPatience": "verses about patience",
+  "searchTryRef": "18:10",
+  "searchTryParents": "what the Quran says about parents",
+  "searchGoTo": "Go to {ref}",
+  "@searchGoTo": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
+  "searchOpenSurah": "Open {surah}",
+  "@searchOpenSurah": {
+    "placeholders": {
+      "surah": {
+        "type": "String"
+      }
+    }
+  },
+  "searchCount": "{count, plural, =1{1 ayah} other{{count} ayat}}",
+  "@searchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchNone": "No ayat found",
+  "searchTranslation": "Saheeh International",
+  "searchReadInContext": "Read in context",
+  "searchRemove": "Remove {query}",
+  "@searchRemove": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchClear": "Clear",
+  "mushafTutorial": "Swipe to turn the page",
+  "homeRoutineDone": "Done",
+  "memoriseMethod": "Today's method",
+  "memoriseAyahByAyah": "Ayah by ayah",
+  "memoriseForBeginners": "For beginners",
+  "memoriseForAnyone": "Any portion",
+  "memorisePageInThree": "Page in 3 sections",
+  "memoriseForDailyPage": "A steady daily page",
+  "audioMurattal": "Murattal",
+  "audioMore": "More",
+  "audioStop": "Stop",
+  "readerFont": "Font",
+  "scanTitle": "Scan",
+  "scanRecord": "Record",
+  "scanStop": "Stop",
+  "scanSend": "Send",
+  "scanDiscard": "Discard",
+  "scanRecite": "Recite an ayah",
+  "scanDownloading": "Downloading {done} of {total} MB",
+  "@scanDownloading": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "scanFinding": "Finding the ayah",
+  "scanOffline": "Connect to the internet and try again",
+  "scanTryLater": "Try again later",
+  "scanNotSetUp": "Scan isn't set up",
+  "scanNoneFound": "No ayah found",
+  "scanCancel": "Cancel",
+  "scanMicOff": "Microphone access is off",
+  "scanFailed": "Couldn't finish: {reason}",
+  "@scanFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "homeQuranPages": "{done} of {target, plural, =1{1 page} other{{target} pages}}",
+  "@homeQuranPages": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "homeQuranMinutes": "{done} of {target} min",
+  "@homeQuranMinutes": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "homeQuranKhatm": "{done} of {target} pages · {percent}% of the mushaf",
+  "@homeQuranKhatm": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "homeHadithCount": "{done} of {target} hadith",
+  "@homeHadithCount": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "homeThisWeek": "{progress} this week",
+  "@homeThisWeek": {
+    "placeholders": {
+      "progress": {
+        "type": "String"
+      }
+    }
+  },
+  "goalsTitle": "Goals",
+  "goalQuran": "Quran",
+  "goalHadith": "Hadith",
+  "goalNone": "Not set",
+  "goalStartAt": "Start at",
+  "goalSave": "Save",
+  "goalRemove": "Remove",
+  "goalHadithDaily": "Read hadith daily",
+  "goalPagesWeekUnit": "{count, plural, =1{page a week} other{pages a week}}",
+  "@goalPagesWeekUnit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "goalPagesWeekLabel": "{count, plural, =1{1 page a week} other{{count} pages a week}}",
+  "@goalPagesWeekLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "goalStartPage": "Page {page} · {surah}",
+  "@goalStartPage": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "surah": {
+        "type": "String"
+      }
+    }
+  },
+  "cardsTitle": "Dua cards",
+  "cardItems": "{count, plural, =1{1 item} other{{count} items}}",
+  "@cardItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cardNew": "New dua card",
+  "cardEdit": "Edit",
+  "cardDelete": "Delete",
+  "cardDeleteConfirm": "Delete {name}?",
+  "@cardDeleteConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cardGoalWhen": "Reminder",
+  "cardStart": "Start",
+  "cardOwnWords": "Your own words",
+  "cardQuran": "Quran",
+  "cardOwnWordsNote": "Not from a source",
+  "cardOwnTitle": "Title",
+  "cardOwnText": "Text",
+  "cardAdd": "Add",
+  "cardUntitled": "My dua card",
+  "cardName": "Name",
+  "cardItemsTitle": "Items",
+  "cardRemoveItem": "Remove",
+  "cardRepeat": "Repeat",
+  "cardAddFrom": "Add from",
+  "cardQuranSource": "Quran",
+  "cardSave": "Save",
+  "cardPickSurah": "Surah",
+  "cardFromAyah": "From ayah",
+  "cardToAyah": "To ayah",
+  "cardItemOf": "Item {n} of {total}",
+  "@cardItemOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "cardComplete": "Complete",
+  "cardPrevious": "Previous",
+  "cardNext": "Next",
+  "cardAddTo": "Add to dua card",
+  "cardNewWithAyah": "New dua card with this",
+  "cardAddToCount": "{count, plural, =0{Add} =1{Add to 1 card} other{Add to {count} cards}}",
+  "@cardAddToCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cardOpen": "Open card",
+  "cardSend": "Send",
+  "cardSendText": "{from} sent you a dua card: {name}\n{link}\nOr in Tadabr, add it with the code {code}",
+  "@cardSendText": {"placeholders": {"from": {"type": "String"}, "name": {"type": "String"}, "link": {"type": "String"}, "code": {"type": "String"}}},
+  "cardSendTextNoName": "A dua card for you: {name}\n{link}\nOr in Tadabr, add it with the code {code}",
+  "@cardSendTextNoName": {"placeholders": {"name": {"type": "String"}, "link": {"type": "String"}, "code": {"type": "String"}}},
+  "cardSendFailed": "Couldn't send it. Check your connection.",
+  "cardSendLimit": "You've sent many cards today. Try again tomorrow.",
+  "cardSentBy": "{name} sent you a dua card",
+  "@cardSentBy": {"placeholders": {"name": {"type": "String"}}},
+  "cardForYou": "A dua card for you",
+  "cardFrom": "From {name}",
+  "@cardFrom": {"placeholders": {"name": {"type": "String"}}},
+  "cardAddMine": "Add to my cards",
+  "cardAddWithCode": "Add with a code",
+  "cardCodeHint": "ABCD-EFGH",
+  "cardOpenCode": "Open",
+  "cardCodeNotFound": "No card has this code.",
+  "cardOpenFailed": "Couldn't open the card. Check your connection.",
+  "reminderTitle": "Reminders",
+  "routineReminderTitle": "Routine reminder time",
+  "routineReminderHint": "When you'll be notified about your routine",
+  "reminderGeneral": "Routine time",
+  "reminderOwn": "Custom time",
+  "reminderAdd": "Add time",
+  "reminderRemove": "Remove",
+  "reminderAroundPrayer": "Around a prayer",
+  "reminderAtTime": "At a time",
+  "reminderBefore": "Before",
+  "reminderAfterLabel": "After",
+  "reminderAfter": "After {prayer}",
+  "@reminderAfter": {
+    "placeholders": {
+      "prayer": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderMinAfter": "{minutes} min after {prayer}",
+  "@reminderMinAfter": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "prayer": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderMinBefore": "{minutes} min before {prayer}",
+  "@reminderMinBefore": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "prayer": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderSave": "Save",
+  "hadithTab": "Hadith",
+  "duasTab": "Duas",
+  "hadithBooks": "Books",
+  "hadithCount": "{count} hadith",
+  "@hadithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hadithOfTheDay": "Hadith of the day",
+  "hadithRef": "{book} {n}",
+  "@hadithRef": {
+    "placeholders": {
+      "book": {
+        "type": "String"
+      },
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "duaTopics": "Topics",
+  "viewAll": "View all",
+  "duasFromHadith": "From hadith",
+  "duasDaily": "Daily",
+  "dailyReference": "Reference",
+  "dailyCredit": "Hisn al-Muslim, Sa'id al-Qahtani. Arabic and English: sunnah.com",
+  "duaByBook": "By book",
+  "duaCount": "{count, plural, =1{1 dua} other{{count} duas}}",
+  "@duaCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hadithChapters": "Chapters",
+  "hadithRange": "Hadith {first}–{last}",
+  "@hadithRange": {
+    "placeholders": {
+      "first": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      }
+    }
+  },
+  "hadithOnSunnah": "sunnah.com",
+  "duaNotReviewed": "Not reviewed yet",
+  "duaFoundIn": "Found in",
+  "tafsirWholePassage": "Read the whole passage",
+  "searchFromBooks": "From the books",
+  "searchBooksLoading": "Searching the books",
+  "searchBooksBusy": "Book search is busy. Try again later.",
+  "searchBooksOffline": "Book search needs the internet",
+  "searchOnQaf": "Qaf",
+  "searchPrintedPage": "Printed page",
+  "searchBooksCredit": "Passages quoted from Qaf (qaf.ai), from the books named above.",
+  "askHint": "Ask anything",
+  "askFoundOn": "{kinds} on “{question}”",
+  "@askFoundOn": {
+    "placeholders": {
+      "kinds": {
+        "type": "String"
+      },
+      "question": {
+        "type": "String"
+      }
+    }
+  },
+  "askLimitReached": "You've asked {count} questions this week. Ask again in a few days.",
+  "@askLimitReached": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askKindQuran": "Quran",
+  "askKindHadith": "hadith",
+  "askKindBooks": "books",
+  "askAnd": "{first} and {last}",
+  "@askAnd": {
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithSearchHint": "Search hadith",
+  "hadithNone": "No hadith found",
+  "reminderRoutineReady": "Today's routine is ready",
+  "reminderPrayerTime": "Time for {prayer}",
+  "@reminderPrayerTime": {"placeholders": {"prayer": {"type": "String"}}},
+  "reminderBegin": "Begin",
+  "reminderLater": "In 10 minutes",
+  "reminderClose": "Close",
+  "reminderPrayers": "Prayer times",
+  "reminderFullScreen": "Full screen",
+  "reminderFullScreenSub": "Over the lock screen",
+  "reminderAllow": "Allow",
+  "reminderExact": "Alarms on the minute",
+  "reminderAskTitle": "Full-screen reminders",
+  "reminderAskTurnOn": "Turn on",
+  "reminderNotNow": "Not now",
+  "widgetsTitle": "Home-screen widgets",
+  "widgetsAdd": "Add",
+  "widgetsByHand": "Add it from your home screen's widgets",
+  "duaOfDay": "Dua of the day",
+  "duaBismillah": "Bismillah",
+  "lookbackTitle": "Look-backs",
+  "lookbackOne": "Look-back",
+  "lookbackHijriYear": "{year} AH",
+  "@lookbackHijriYear": {"placeholders": {"year": {"type": "String"}}},
+  "lookbackKindHijri": "Hijri year",
+  "lookbackKindYear": "Year",
+  "lookbackCheck": "Check back on {date}",
+  "@lookbackCheck": {"placeholders": {"date": {"type": "String"}}},
+  "lookbackMinutes": "{count, plural, =1{minute with the Quran} other{minutes with the Quran}}",
+  "@lookbackMinutes": {"placeholders": {"count": {"type": "int"}}},
+  "lookbackPages": "{count, plural, =1{page read} other{pages read}}",
+  "@lookbackPages": {"placeholders": {"count": {"type": "int"}}},
+  "lookbackGoalDays": "{count, plural, =1{day your Quran goal was met} other{days your Quran goal was met}}",
+  "@lookbackGoalDays": {"placeholders": {"count": {"type": "int"}}},
+  "lookbackGoalWeeks": "{count, plural, =1{week your Quran goal was met} other{weeks your Quran goal was met}}",
+  "@lookbackGoalWeeks": {"placeholders": {"count": {"type": "int"}}},
+  "lookbackKhatm": "of your khatm",
+  "lookbackKhatmDone": "Khatm complete",
+  "lookbackSurahs": "Your surahs",
+  "lookbackActive": "{count, plural, =1{active day} other{active days}}",
+  "@lookbackActive": {"placeholders": {"count": {"type": "int"}}},
+  "lookbackStreak": "days, your longest streak",
+  "lookbackPrayer": "You read most after",
+  "lookbackSaved": "Surah you saved most from",
+  "lookbackSavedCount": "{count, plural, =1{1 ayah saved} other{{count} ayat saved}}",
+  "@lookbackSavedCount": {"placeholders": {"count": {"type": "int"}}},
+  "lookbackBooks": "Hadith books you read most",
+  "lookbackHadith": "The hadith you read most",
+  "lookbackHadithDays": "{count, plural, =1{on 1 day} other{on {count} days}}",
+  "@lookbackHadithDays": {"placeholders": {"count": {"type": "int"}}},
+  "lookbackBadges": "Badges earned",
+  "lookbackMonths": "Pages each month",
+  "lookbackSoFar": "So far in {year}",
+  "@lookbackSoFar": {"placeholders": {"year": {"type": "String"}}},
+  "lookbackHadithRead": "{count, plural, =1{hadith} other{hadith}}",
+  "@lookbackHadithRead": {"placeholders": {"count": {"type": "int"}}},
+  "lookbackMinutesShort": "{count, plural, =1{minute} other{minutes}}",
+  "@lookbackMinutesShort": {"placeholders": {"count": {"type": "int"}}},
+  "lookbackNext": "Next",
+  "lookbackPrevious": "Previous",
+  "hadithOpenChapter": "Open chapter",
+  "hadithOpen": "Open hadith",
+  "hadithPrevious": "Previous",
+  "hadithNext": "Next",
+  "hadithChapterFailed": "This chapter couldn't be opened",
+  "searchTheBooks": "Search the books",
+  "searchBooksNone": "Nothing found in the books",
+  "goalSessionPages": "{done} of {target} pages",
+  "@goalSessionPages": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "goalSessionMinutes": "{done} of {target} min",
+  "@goalSessionMinutes": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "goalContinueLater": "Continue later",
+  "goalSessionMissed": "Missed: {done} of {target} pages",
+  "@goalSessionMissed": {"placeholders": {"done": {"type": "int"}, "target": {"type": "int"}}},
+  "goalMissedTitle": "Missed pages",
+  "goalMissedCount": "{count, plural, =1{1 page from earlier days} other{{count} pages from earlier days}}",
+  "@goalMissedCount": {"placeholders": {"count": {"type": "int"}}},
+  "goalMissedReadNow": "Read now",
+  "goalMissedLater": "Later",
+  "goalAlhamdulillah": "Alhamdulillah",
+  "goalBarakallah": "Barakallahu fihi",
+  "notifCardTitle": "Turn on notifications",
+  "notifCardPrayers": "Reminders after {prayers}",
+  "@notifCardPrayers": {
+    "placeholders": {
+      "prayers": {
+        "type": "String"
+      }
+    }
+  },
+  "notifCardTimes": "Reminders for your routine",
+  "notifCardTurnOn": "Turn on",
+  "ramadanTitle": "Ramadan {year}",
+  "@ramadanTitle": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "ramadanDaysUntil": "{count, plural, =1{day until Ramadan} other{days until Ramadan}}",
+  "@ramadanDaysUntil": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ramadanTonight": "Begins tonight",
+  "ramadanExpected": "Expected {date}",
+  "@ramadanExpected": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "ramadanDay": "Day {day} of {length}",
+  "@ramadanDay": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "length": {
+        "type": "int"
+      }
+    }
+  },
+  "ramadanLastTen": "The last ten nights",
+  "ramadanSuhoorEnds": "Suhoor ends",
+  "ramadanIftar": "Iftar",
+  "goalHadithRef": "{book} · Book {chapter}, Hadith {n}",
+  "@goalHadithRef": {
+    "placeholders": {
+      "book": {
+        "type": "String"
+      },
+      "chapter": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "homeBeginReading": "Begin your Quran reading",
+  "goalSessionMinutesLabel": "{count} minutes a day",
+  "@goalSessionMinutesLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tabRoutine": "Routine",
+  "readerPullNext": "Pull for {surah}",
+  "@readerPullNext": {
+    "placeholders": {
+      "surah": {
+        "type": "String"
+      }
+    }
+  },
+  "readerReleaseNext": "Release for {surah}",
+  "@readerReleaseNext": {
+    "placeholders": {
+      "surah": {
+        "type": "String"
+      }
+    }
+  },
+  "readerPageEnd": "End of page {page}",
+  "@readerPageEnd": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "routineMode": "Routine mode",
+  "routineNormalQuran": "Normal Quran",
+  "routineContinueNormal": "Continue in normal mode",
+  "goalMissedPages": "Missed: {count, plural, =1{1 page} other{{count} pages}}",
+  "@goalMissedPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "readerTranslationPick": "Translation",
+  "readerTransliteration": "Transliteration",
+  "readerReciter": "Reciter",
+  "readerTafsirPick": "Tafsir",
+  "playerUnderArabic": "Under the Arabic",
+  "playerLineNone": "Nothing",
+  "playerSettings": "Player settings",
+  "tafsirChange": "Change",
+  "bookmarksLocalTitle": "Saved on this phone",
+  "bookmarksLocalBody": "Your bookmarks are kept on this phone.",
+  "bookmarksLocalOk": "OK",
+  "estimateDays": "{count, plural, =1{Finish in 1 day} other{Finish in {count} days}}",
+  "@estimateDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "estimateOneMonth": "Finish in 1 month",
+  "estimateMonths": "{count, plural, =1{Finish in about 1 month} other{Finish in about {count} months}}",
+  "@estimateMonths": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "estimateYears": "{count, plural, =1{Finish in about 1 year} other{Finish in about {count} years}}",
+  "@estimateYears": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "estimatePagesADay": "{count, plural, =1{About 1 page a day} other{About {count} pages a day}}",
+  "@estimatePagesADay": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cardDuaKind": "Dua",
+  "cardDailyKind": "Hisn al-Muslim",
+  "cardDuaSource": "Duas",
+  "cardDailySource": "Daily duas",
+  "cardPickDua": "Add a dua",
+  "cardSearchDuas": "Search duas",
+  "cardNoDuas": "No duas found",
+  "routineAdd": "Add to routine",
+  "routineTitle": "Routine",
+  "yourRoutine": "Your Routine",
+  "routineDaily": "Daily",
+  "routineWeekly": "Weekly",
+  "routineRemove": "Remove from routine",
+  "routineSave": "Save",
+  "routineNone": "Not in a routine",
+  "cardsCount": "{n, plural, =0{No cards yet} =1{card} other{cards}}",
+  "@cardsCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "themeTitle": "Theme",
+  "themeLight": "Light",
+  "themeTahajjud": "Tahajjud",
+  "themeFajrClay": "Fajr Clay",
+  "communityPrivate": "Private",
+  "communityEvents": "Events",
+  "communityPrivateLater": "Private circles are not here yet.",
+  "communityAll": "All",
+  "communityThisWeek": "This week",
+  "communityLater": "Later",
+  "communityNoneWeek": "Nothing this week yet.",
+  "communityShare": "Share an event",
+  "communityPost": "Post event",
+  "communityClose": "Close",
+  "communityName": "Event name",
+  "communityType": "Type",
+  "communityDate": "Date",
+  "communityTime": "Time",
+  "communityAddDate": "Add a date",
+  "communityAddTime": "Add a time",
+  "communitySetTime": "A set time",
+  "communityPlace": "Place",
+  "communityPlaceHint": "People will see this on a map.",
+  "communityAbout": "About",
+  "communityAboutHint": "What happens, who it's for, anything to bring…",
+  "communityLink": "Link",
+  "communityLinkHint": "Add a link for sign-up or details",
+  "communityLinkBad": "Use a link that starts with https://",
+  "communityNote": "Everyone in {country} can see this. Keep it to Islamic events, and please be accurate.",
+  "@communityNote": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "communityEmpty": "No events in {country} yet. Share one when you know of it.",
+  "@communityEmpty": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "communityLocal": "These stay on this phone until the community server is connected.",
+  "communityGoing": "{count} going",
+  "@communityGoing": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "communityImGoing": "I'm going",
+  "communityGoingNow": "Going",
+  "communityAddCalendar": "Add to calendar",
+  "communityOpenMaps": "Open in Maps",
+  "communityPosted": "Posted by {name} · {when}",
+  "@communityPosted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "communityYou": "you",
+  "communitySomeone": "Someone",
+  "communityToday": "today",
+  "communityYesterday": "yesterday",
+  "communityDaysAgo": "{count} days ago",
+  "@communityDaysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "communityReport": "Report this event",
+  "communityReported": "Reported. Thank you.",
+  "communityRemove": "Remove event",
+  "communityRemoveAsk": "Take this event down? People will no longer see it.",
+  "communityCancel": "Cancel",
+  "communityRequired": "Add the name, the kind of event, a date, a time and a place.",
+  "communityFailed": "Couldn't reach the community server.",
+  "communityMissing": "This event is no longer listed.",
+  "communityRetry": "Try again",
+  "communityOtherCountry": "Another country",
+  "communityDuplicateTitle": "This event is already listed",
+  "communityDuplicateBody": "{title} is already on the list for this day and place.",
+  "@communityDuplicateBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "communityOpenExisting": "Open it",
+  "communityAlsoShared": "{count, plural, =1{1 other person also shared this} other{{count} other people also shared this}}",
+  "@communityAlsoShared": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "repeatTitle": "Repeat",
+  "repeatFrom": "From",
+  "repeatTo": "To",
+  "repeatThisAyah": "This ayah",
+  "repeatWholeSurah": "Whole surah",
+  "repeatEachAyah": "Each ayah",
+  "repeatRange": "Whole range",
+  "repeatWaqf": "Stop at waqf",
+  "repeatEachWaqf": "Each waqf",
+  "repeatTimes": "{n}×",
+  "@repeatTimes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "repeatAyahRange": "Ayah {from}–{to}",
+  "@repeatAyahRange": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "repeatOneAyah": "Ayah {n}",
+  "@repeatOneAyah": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "audioPieceOf": "waqf {n} of {total}",
+  "@audioPieceOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "audioRound": "{n} of {total}",
+  "@audioRound": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "tabProfile": "Profile",
+  "profileGoals": "Goals",
+  "profileProgress": "Progress",
+  "profileStreakDays": "{count, plural, =0{No streak yet} =1{1 day} other{{count} days}}",
+  "@profileStreakDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileBestStreak": "{count, plural, =1{Best: 1 day} other{Best: {count} days}}",
+  "@profileBestStreak": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "progressStreak": "Streak",
+  "progressCalendar": "Reading",
+  "progressWeek": "Week",
+  "progressMonth": "Month",
+  "progressPagesCount": "{count, plural, =1{1 page} other{{count} pages}}",
+  "@progressPagesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "progressTotals": "All time",
+  "progressPagesRead": "Quran pages read",
+  "progressTime": "Time reading Quran",
+  "progressHadith": "Hadith read",
+  "progressMushaf": "Mushaf covered",
+  "progressMushafValue": "{count} of {total}",
+  "@progressMushafValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "progressHours": "{hours}h {minutes}m",
+  "@progressHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "progressMinutes": "{count}m",
+  "@progressMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "progressLess": "Less",
+  "progressMore": "More",
+  "quranFinishedTitle": "Quran finished",
+  "atharTitle": "Athar",
+  "atharCount": "{count, plural, =1{1 habit} other{{count} habits}}",
+  "@atharCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "atharAddTitle": "Add “{name}” to Athar?",
+  "@atharAddTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "atharAddBody": "It leaves your goals. Its record is kept.",
+  "atharAdd": "Add to Athar",
+  "atharAdded": "Added to Athar",
+  "atharTimes": "Times done",
+  "atharBest": "Best streak",
+  "atharVisit": "Visit Athar",
+  "atharBackGoals": "Back to goals",
+  "atharNone": "None yet",
+  "quranFinishedAgain": "Start again",
+  "goalsCompleted": "Completed",
+  "goalMushafRead": "{pages} of {total} pages of the mushaf",
+  "@goalMushafRead": {
+    "placeholders": {
+      "pages": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "goalThisWeek": "This week",
+  "goalToday": "Today",
+  "goalHistory": "History",
+  "goalDaysMet": "{count, plural, =1{Met on 1 day} other{Met on {count} days}}",
+  "@goalDaysMet": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "goalWeeksMet": "{count, plural, =1{Met in 1 week} other{Met in {count} weeks}}",
+  "@goalWeeksMet": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "goalEdit": "Edit",
+  "goalRead": "Read",
+  "hijriMonth": "{month, select, m1{Muharram} m2{Safar} m3{Rabi al-Awwal} m4{Rabi al-Akhir} m5{Jumada al-Ula} m6{Jumada al-Akhirah} m7{Rajab} m8{Shaban} m9{Ramadan} m10{Shawwal} m11{Dhu al-Qadah} m12{Dhu al-Hijjah} other{}}",
+  "@hijriMonth": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "shareDaysInARow": "{count, plural, =1{day in a row} other{days in a row}}",
+  "@shareDaysInARow": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sharePagesRead": "{count, plural, =1{page of the Quran read} other{pages of the Quran read}}",
+  "@sharePagesRead": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shareOnDays": "{count, plural, =1{on 1 day} other{on {count} days}}",
+  "@shareOnDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shareShowName": "Show my name",
+  "sharePreviousVerse": "Previous verse",
+  "shareNextVerse": "Next verse",
+  "shareImage": "Share image",
+  "shareAsText": "Share as text",
+  "shareLabelHadith": "Hadith",
+  "shareLabelDua": "Dua",
+  "shareRoutine": "Daily routine",
+  "shareIn": "in {period}",
+  "@shareIn": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "shareThisWeek": "this week",
+  "shareSince": "Since {date}",
+  "@shareSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "shareAllTimeSince": "All time since",
+  "shareThisMonth": "This month",
+  "goalsManage": "Manage goals",
+  "goalsAdd": "Add a goal",
+  "syncNudgeTitle": "Saved on this phone only",
+  "syncNudgeGoals": "Sign in to keep your goals in sync.",
+  "syncNudgeBookmarks": "Sign in to keep your bookmarks in sync.",
+  "syncNudgeClose": "Close",
+  "syncNudgeAll": "If the app is removed, your goals, badges and Athar go with it. Sign in to keep them.",
+  "accountSoon": "Sign-in comes in an update.",
+  "accountGuest": "Guest",
+  "accountContinue": "Continue with an account",
+  "badgesTitle": "Badges",
+  "badgeDays": "{count} days",
+  "@badgeDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeSurah": "Surah finished",
+  "badgeRamadanKhatm": "Ramadan Khatm",
+  "badgeRamadanHadith": "Ramadan Hadith",
+  "badgeHowStreak": "{count} days in a row",
+  "@badgeHowStreak": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeHowNiyyah": "Set your intention",
+  "badgeHowWafa": "Complete a habit",
+  "badgeHowSurah": "Read a surah to the end",
+  "badgeHowTadabbur": "Write a reflection",
+  "badgeHowKhatm": "Finish the whole Quran for the first time",
+  "badgeHowRamadanKhatm": "Whole Quran in Ramadan",
+  "badgeHowRamadanHadith": "A hadith every day",
+  "badgeNew": "New badge unlocked",
+  "badgeEarnedOn": "Earned · {date}",
+  "@badgeEarnedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "badgeClaim": "Claim badge",
+  "badgeViewAll": "View badges",
+  "badgeHabitDone": "Habit completed",
+  "badgeHabitDoneTitle": "Habit completed!",
+  "badgeDayStreak": "DAY STREAK",
+  "badgeMilestones": "Milestones",
+  "badgeQuranGroup": "Quran",
+  "badgeHabits": "{count} habits",
+  "@badgeHabits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeHadithCount": "{count} hadith",
+  "@badgeHadithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeHowHabits": "Complete habits {count} times",
+  "@badgeHowHabits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeHowHadith": "Read {count} hadith",
+  "@badgeHowHadith": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeJuz": "First Juzʾ",
+  "badgeHowJuz": "Read 20 pages of the mushaf",
+  "badgeKahf": "Al-Kahf on Friday",
+  "badgeHowKahf": "Read Surat al-Kahf on a Friday",
+  "badgeHowAhlQuran": "Finish the Quran 5 times",
+  "badgeCard": "First dua card",
+  "badgeHowCard": "Make a dua card",
+  "badgeBack": "Welcome back",
+  "badgeHowBack": "Return to a habit after 7 days away",
+  "badgeBackButton": "Back",
+  "badgeAchievements": "Achievements",
+  "badgeRamadan": "Ramadan",
+  "badgeOpensInRamadan": "Opens in Ramadan",
+  "badgeCount": "{done} of {total}",
+  "@badgeCount": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "goalDeleteTitle": "Delete “{name}” permanently?",
+  "@goalDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "goalDeleteBody": "Everything recorded for it is deleted too and can't be recovered. Badges you've earned stay.",
+  "goalDeleteConfirm": "Yes, delete permanently",
+  "goalDeleteCancel": "Cancel"
+}

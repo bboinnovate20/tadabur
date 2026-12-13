@@ -1,0 +1,151 @@
+{
+ "ghunnah": {
+  "surah": 114,
+  "ayah": 6,
+  "text": "ٱلْجِنَّةِ",
+  "spans": [
+   [
+    0,
+    1,
+    "ham_wasl"
+   ],
+   [
+    5,
+    8,
+    "ghunnah"
+   ]
+  ],
+  "clip": "assets/audio/tajweed/ghunnah.mp3"
+ },
+ "tafkhim": {
+  "surah": 1,
+  "ayah": 6,
+  "text": "ٱلصِّرَٰطَ",
+  "spans": [
+   [
+    0,
+    1,
+    "ham_wasl"
+   ],
+   [
+    1,
+    2,
+    "laam_shamsiyah"
+   ],
+   [
+    5,
+    8,
+    "madda_normal"
+   ]
+  ],
+  "clip": "assets/audio/tajweed/tafkhim.mp3"
+ },
+ "qalqalah": {
+  "surah": 112,
+  "ayah": 1,
+  "text": "أَحَدٌ",
+  "spans": [
+   [
+    4,
+    6,
+    "qalaqah"
+   ]
+  ],
+  "clip": "assets/audio/tajweed/qalqalah.mp3"
+ },
+ "silent": {
+  "surah": 91,
+  "ayah": 1,
+  "text": "وَٱلشَّمْسِ",
+  "spans": [
+   [
+    2,
+    3,
+    "ham_wasl"
+   ],
+   [
+    3,
+    4,
+    "laam_shamsiyah"
+   ]
+  ],
+  "clip": "assets/audio/tajweed/silent.mp3"
+ },
+ "madd2": {
+  "surah": 1,
+  "ayah": 4,
+  "text": "مَـٰلِكِ",
+  "spans": [
+   [
+    0,
+    4,
+    "madda_normal"
+   ]
+  ],
+  "clip": "assets/audio/tajweed/madd2.mp3"
+ },
+ "madd246": {
+  "surah": 1,
+  "ayah": 2,
+  "text": "ٱلْعَـٰلَمِينَ",
+  "spans": [
+   [
+    0,
+    1,
+    "ham_wasl"
+   ],
+   [
+    3,
+    7,
+    "madda_normal"
+   ],
+   [
+    9,
+    12,
+    "madda_permissible"
+   ]
+  ],
+  "clip": "assets/audio/tajweed/madd246.mp3"
+ },
+ "madd45": {
+  "surah": 110,
+  "ayah": 1,
+  "text": "جَآءَ",
+  "spans": [
+   [
+    0,
+    4,
+    "madda_obligatory_mottasel"
+   ]
+  ],
+  "clip": "assets/audio/tajweed/madd45.mp3"
+ },
+ "madd6": {
+  "surah": 1,
+  "ayah": 7,
+  "text": "ٱلضَّآلِّينَ",
+  "spans": [
+   [
+    0,
+    1,
+    "ham_wasl"
+   ],
+   [
+    1,
+    2,
+    "laam_shamsiyah"
+   ],
+   [
+    2,
+    7,
+    "madda_necessary"
+   ],
+   [
+    7,
+    11,
+    "madda_permissible"
+   ]
+  ],
+  "clip": "assets/audio/tajweed/madd6.mp3"
+ }
+}

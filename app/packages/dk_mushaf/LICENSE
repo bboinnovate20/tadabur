@@ -1,0 +1,14 @@
+dk_mushaf bundles third-party work under these licences:
+
+1. third_party/harfbuzz: DigitalKhatt's fork of HarfBuzz, "Old MIT" licence.
+   See third_party/harfbuzz/COPYING and third_party/harfbuzz/VENDORED.md.
+
+2. assets/fonts/digitalkhatt.otf: from https://github.com/DigitalKhatt/mushaf-android
+   (app/src/main/assets/fonts/digitalkhatt.otf). That repository is MIT licensed
+   and names no separate font licence. Notice: assets/fonts/digitalkhatt-NOTICE.txt.
+
+3. assets/fixtures/page293.json: page 293 of DigitalKhatt's 1441 Madinah text, from
+   https://github.com/DigitalKhatt/digitalkhatt-js (MIT). Test fixture only.
+
+4. src/dk_mushaf.cc and lib/src/mushaf_page_painter.dart follow
+   DigitalKhatt/mushaf-android text-rendering.cpp (MIT).

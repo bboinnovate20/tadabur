@@ -1,0 +1,29 @@
+{
+ "source": "catalog/dist/quran-v1.sqlite (sha256 425e5ef6bc04); text_uthmani + Saheeh International (Quran Foundation)",
+ "welcome": {
+  "surah": 4,
+  "ayah": 82,
+  "surahName": "An-Nisa",
+  "excerpt": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ",
+  "translationExcerpt": "Then do they not reflect upon the Qur’ān?"
+ },
+ "firstTask": {
+  "surah": 94,
+  "surahName": "Ash-Sharh",
+  "translationName": "Saheeh International",
+  "ayat": [
+   {
+    "surah": 94,
+    "ayah": 5,
+    "text": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+    "translation": "For indeed, with hardship [will be] ease [i.e., relief]."
+   },
+   {
+    "surah": 94,
+    "ayah": 6,
+    "text": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+    "translation": "Indeed, with hardship [will be] ease."
+   }
+  ]
+ }
+}

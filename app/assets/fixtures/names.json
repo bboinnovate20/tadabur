@@ -1,0 +1,4143 @@
+{
+ "about": "Reviewed name meanings shown on onboarding screen 02b. Researched through Shamela's MCP (catalog/catalog/names/research.py); meanings and notes are in our own words, each source is a Shamela page link (nothing copied). Entries are used only once checked_by is set; bearers are written by the reviewer from bearer_candidates.",
+ "names": [
+  {
+   "spellings": [
+    "Muhammad",
+    "Mohammed",
+    "Mohamed",
+    "Muhammed",
+    "Muhammadu",
+    "Mamadou",
+    "Mohamadou"
+   ],
+   "arabic": "محمد",
+   "gender": "m",
+   "meaning": "Much praised; the one praised again and again.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "محمد بن ابي برزة",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٢٦٠)](https://shamela.ws/book/9767/3224)"
+    },
+    {
+     "arabic_heading": "محمد بن ثوبان:",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٢٦٠)](https://shamela.ws/book/9767/3224)"
+    },
+    {
+     "arabic_heading": "محمد بن جزء الزبيدي",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٢٦٠)](https://shamela.ws/book/9767/3224)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ahmad",
+    "Ahmed",
+    "Ahmadu",
+    "Amadou"
+   ],
+   "arabic": "أحمد",
+   "gender": "m",
+   "meaning": "Most praiseworthy.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Mahmud",
+    "Mahmoud",
+    "Mahmood"
+   ],
+   "arabic": "محمود",
+   "gender": "m",
+   "meaning": "Praised.",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ١٠٠)](https://shamela.ws/book/21710/660)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "محمود بن عمير بن سعد الانصاري",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٣٤)](https://shamela.ws/book/9767/2998)"
+    },
+    {
+     "arabic_heading": "محمود بن لبيد",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٣٥)](https://shamela.ws/book/9767/2999)"
+    },
+    {
+     "arabic_heading": "محمود بن مسلمة",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٣٥)](https://shamela.ws/book/9767/2999)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hamid",
+    "Hamed",
+    "Hamidu"
+   ],
+   "arabic": "حامد",
+   "gender": "m",
+   "meaning": "One who praises (Allah).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdullah",
+    "Abdullahi",
+    "Abdallah",
+    "Abdoulaye",
+    "Abdulahi"
+   ],
+   "arabic": "عبد الله",
+   "gender": "m",
+   "meaning": "Servant of Allah.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "عبد الله بن عبد الله",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ١٣٥)](https://shamela.ws/book/9767/1878)"
+    },
+    {
+     "arabic_heading": "عبد الله بن عبد الله بن سراقة:",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ١٣٥)](https://shamela.ws/book/9767/1878)"
+    },
+    {
+     "arabic_heading": "عبد الله بن عبد الله:",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ١٣٥)](https://shamela.ws/book/9767/1878)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdulrahman",
+    "Abdurrahman",
+    "Abdul Rahman",
+    "Abdourahmane",
+    "Abdulrahaman"
+   ],
+   "arabic": "عبد الرحمن",
+   "gender": "m",
+   "meaning": "Servant of the Most Merciful.",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ٤٩٨)](https://shamela.ws/book/21710/1058)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "عبد الرحمن بن خلاد",
+     "source": "[الإصابة في تمييز الصحابة (٥/ ١٧٤)](https://shamela.ws/book/9767/2556)"
+    },
+    {
+     "arabic_heading": "عبد الرحمن بن ابي درهم الكندي",
+     "source": "[الإصابة في تمييز الصحابة (٥/ ١٧٥)](https://shamela.ws/book/9767/2557)"
+    },
+    {
+     "arabic_heading": "عبد الرحمن بن سابط",
+     "source": "[الإصابة في تمييز الصحابة (٥/ ١٧٥)](https://shamela.ws/book/9767/2557)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdulkadir",
+    "Abdulqadir",
+    "Abdoulkader",
+    "Abdulkadri"
+   ],
+   "arabic": "عبد القادر",
+   "gender": "m",
+   "meaning": "Servant of the All-Capable.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdulaziz",
+    "Abdulazeez",
+    "Abdoulaziz"
+   ],
+   "arabic": "عبد العزيز",
+   "gender": "m",
+   "meaning": "Servant of the Almighty.",
+   "sources": [
+    "[لسان العرب (٥/ ٣٧٤)](https://shamela.ws/book/1687/2958)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdulrasheed",
+    "Abdulrashid",
+    "Abdurrashid"
+   ],
+   "arabic": "عبد الرشيد",
+   "gender": "m",
+   "meaning": "Servant of the One who guides rightly.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdulwahab",
+    "Abdulwahhab",
+    "Abdoulwahab"
+   ],
+   "arabic": "عبد الوهاب",
+   "gender": "m",
+   "meaning": "Servant of the Bestower.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdulmalik",
+    "Abdulmaliki"
+   ],
+   "arabic": "عبد الملك",
+   "gender": "m",
+   "meaning": "Servant of the King.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٣٥١)](https://shamela.ws/book/21710/2401)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "عبد الملك بن اكيدر:",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ٣١٨)](https://shamela.ws/book/9767/2061)"
+    },
+    {
+     "arabic_heading": "عبد الملك بن سنان:",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ٣١٨)](https://shamela.ws/book/9767/2061)"
+    },
+    {
+     "arabic_heading": "عبد الملك بن عباد",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ٣١٨)](https://shamela.ws/book/9767/2061)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdulkarim",
+    "Abdulkareem",
+    "Abdoulkarim"
+   ],
+   "arabic": "عبد الكريم",
+   "gender": "m",
+   "meaning": "Servant of the Most Generous.",
+   "sources": [
+    "[لسان العرب (١٢/ ٥١١)](https://shamela.ws/book/1687/6424)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdulhamid",
+    "Abdulhameed"
+   ],
+   "arabic": "عبد الحميد",
+   "gender": "m",
+   "meaning": "Servant of the Praiseworthy.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdulmajid",
+    "Abdulmajeed"
+   ],
+   "arabic": "عبد المجيد",
+   "gender": "m",
+   "meaning": "Servant of the Glorious.",
+   "sources": [
+    "[لسان العرب (٣/ ٣٩٥)](https://shamela.ws/book/1687/1837)",
+    "[لسان العرب (٣/ ٣٩٦)](https://shamela.ws/book/1687/1838)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdulghani",
+    "Abdulganiyu",
+    "Abdulgani"
+   ],
+   "arabic": "عبد الغني",
+   "gender": "m",
+   "meaning": "Servant of the Self-Sufficient.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdulwahid",
+    "Abdulwaheed",
+    "Abdulwahidi"
+   ],
+   "arabic": "عبد الواحد",
+   "gender": "m",
+   "meaning": "Servant of the One.",
+   "sources": [
+    "[معجم مقاييس اللغة (٦/ ٩٠)](https://shamela.ws/book/21710/2623)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdulsalam",
+    "Abdussalam",
+    "Abdoulsalam"
+   ],
+   "arabic": "عبد السلام",
+   "gender": "m",
+   "meaning": "Servant of the Source of Peace.",
+   "sources": [
+    "[القاموس المحيط (ص ١١٢٢)](https://shamela.ws/book/7283/1098)",
+    "[القاموس المحيط (ص ١١٢٣)](https://shamela.ws/book/7283/1099)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abdullatif",
+    "Abdullateef"
+   ],
+   "arabic": "عبد اللطيف",
+   "gender": "m",
+   "meaning": "Servant of the Most Kind.",
+   "sources": [
+    "[لسان العرب (٩/ ٣١٦)](https://shamela.ws/book/1687/4623)",
+    "[معجم مقاييس اللغة (٥/ ٢٥٠)](https://shamela.ws/book/21710/2301)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abubakar",
+    "Abu Bakr",
+    "Abubakr",
+    "Aboubacar",
+    "Boubacar",
+    "Abubakari"
+   ],
+   "arabic": "أبو بكر",
+   "gender": "m",
+   "meaning": "A kunya meaning 'father of the young camel', borne by Abu Bakr as-Siddiq.",
+   "sources": [
+    "[لسان العرب (٤/ ٧٩)](https://shamela.ws/book/1687/2039)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "ابو بكر بن شعوب الليثي:",
+     "source": "[الإصابة في تمييز الصحابة (٧/ ٣٨)](https://shamela.ws/book/9767/3570)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Umar",
+    "Omar",
+    "Umaru",
+    "Oumar",
+    "Omaru"
+   ],
+   "arabic": "عمر",
+   "gender": "m",
+   "meaning": "Long-lived; thriving.",
+   "sources": [
+    "[لسان العرب (٣/ ٥٣)](https://shamela.ws/book/1687/1495)",
+    "[معجم مقاييس اللغة (٤/ ٣٦٦)](https://shamela.ws/book/21710/1907)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "عمر بن سالم الخزاعي",
+     "source": "[الإصابة في تمييز الصحابة (٥/ ٢١٧)](https://shamela.ws/book/9767/2599)"
+    },
+    {
+     "arabic_heading": "عمر بن سراقة",
+     "source": "[الإصابة في تمييز الصحابة (٥/ ٢١٨)](https://shamela.ws/book/9767/2600)"
+    },
+    {
+     "arabic_heading": "عمر بن سعد السلمي",
+     "source": "[الإصابة في تمييز الصحابة (٥/ ٢١٨)](https://shamela.ws/book/9767/2600)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Uthman",
+    "Usman",
+    "Othman",
+    "Ousmane",
+    "Usmanu",
+    "Osman"
+   ],
+   "arabic": "عثمان",
+   "gender": "m",
+   "meaning": "A young bustard (a bird); the name of Uthman ibn Affan.",
+   "sources": [
+    "[معجم مقاييس اللغة (٤/ ٢٢٩)](https://shamela.ws/book/21710/1770)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "عثمان بن الارقم",
+     "source": "[الإصابة في تمييز الصحابة (٥/ ٢٠٠)](https://shamela.ws/book/9767/2582)"
+    },
+    {
+     "arabic_heading": "عثمان بن الازرق",
+     "source": "[الإصابة في تمييز الصحابة (٥/ ٢٠٠)](https://shamela.ws/book/9767/2582)"
+    },
+    {
+     "arabic_heading": "عثمان بن شماس",
+     "source": "[الإصابة في تمييز الصحابة (٥/ ٢٠٠)](https://shamela.ws/book/9767/2582)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ali",
+    "Aliyu",
+    "Aly",
+    "Alhaji Ali"
+   ],
+   "arabic": "علي",
+   "gender": "m",
+   "meaning": "High, exalted.",
+   "sources": [
+    "[معجم مقاييس اللغة (٤/ ١١٥)](https://shamela.ws/book/21710/1656)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "علي بن الحكم السلمي",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ٤٦٢)](https://shamela.ws/book/9767/2205)"
+    },
+    {
+     "arabic_heading": "علي بن رفاعة القرظي",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ٤٦٣)](https://shamela.ws/book/9767/2206)"
+    },
+    {
+     "arabic_heading": "علي بن ركانة",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ٤٦٣)](https://shamela.ws/book/9767/2206)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hassan",
+    "Hasan",
+    "Hassane",
+    "Hasanu"
+   ],
+   "arabic": "حسن",
+   "gender": "m",
+   "meaning": "Good, beautiful.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hussain",
+    "Husain",
+    "Hussein",
+    "Housseini",
+    "Huseini"
+   ],
+   "arabic": "حسين",
+   "gender": "m",
+   "meaning": "Little good one; a fond form of Hasan.",
+   "sources": [
+    "[لسان العرب (١٣/ ١١٤)](https://shamela.ws/book/1687/6675)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ibrahim",
+    "Ibrohim",
+    "Ibrahima",
+    "Ibrahimah",
+    "Brahim",
+    "Iburahim"
+   ],
+   "arabic": "إبراهيم",
+   "gender": "m",
+   "meaning": "The name of the Prophet Ibrahim (Abraham).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "ابراهيم بن الحارث",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٣٢٢)](https://shamela.ws/book/9767/307)"
+    },
+    {
+     "arabic_heading": "ابراهيم بن خلاد",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٣٢٢)](https://shamela.ws/book/9767/307)"
+    },
+    {
+     "arabic_heading": "ابراهيم بن صالح",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٣٢٢)](https://shamela.ws/book/9767/307)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ismail",
+    "Ismaila",
+    "Ismael",
+    "Ismaili",
+    "Smaila"
+   ],
+   "arabic": "إسماعيل",
+   "gender": "m",
+   "meaning": "The name of the Prophet Ismail (Ishmael).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ishaq",
+    "Ishaku",
+    "Isiaka",
+    "Isiaq",
+    "Isaka"
+   ],
+   "arabic": "إسحاق",
+   "gender": "m",
+   "meaning": "The name of the Prophet Ishaq (Isaac).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Yaqub",
+    "Yakubu",
+    "Yakub",
+    "Yacouba",
+    "Yakoub"
+   ],
+   "arabic": "يعقوب",
+   "gender": "m",
+   "meaning": "The name of the Prophet Yaqub (Jacob).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Yusuf",
+    "Yusufu",
+    "Youssouf",
+    "Yousef",
+    "Yusif"
+   ],
+   "arabic": "يوسف",
+   "gender": "m",
+   "meaning": "The name of the Prophet Yusuf (Joseph).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Musa",
+    "Moussa",
+    "Musah",
+    "Mousa"
+   ],
+   "arabic": "موسى",
+   "gender": "m",
+   "meaning": "The name of the Prophet Musa (Moses).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Harun",
+    "Haruna",
+    "Harouna",
+    "Haroun"
+   ],
+   "arabic": "هارون",
+   "gender": "m",
+   "meaning": "The name of the Prophet Harun (Aaron).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Dawud",
+    "Dauda",
+    "Daouda",
+    "Dawood",
+    "Daud"
+   ],
+   "arabic": "داود",
+   "gender": "m",
+   "meaning": "The name of the Prophet Dawud (David).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Sulaiman",
+    "Sulayman",
+    "Suleiman",
+    "Souleymane",
+    "Sulaimon",
+    "Sulemana"
+   ],
+   "arabic": "سليمان",
+   "gender": "m",
+   "meaning": "The name of the Prophet Sulayman (Solomon).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "سليمان بن صرد",
+     "source": "[الإصابة في تمييز الصحابة (٣/ ١٤٤)](https://shamela.ws/book/9767/1375)"
+    },
+    {
+     "arabic_heading": "سليمان بن عمرو بن حديدة",
+     "source": "[الإصابة في تمييز الصحابة (٣/ ١٤٥)](https://shamela.ws/book/9767/1376)"
+    },
+    {
+     "arabic_heading": "سليمان بن ابي سليمان الشامي",
+     "source": "[الإصابة في تمييز الصحابة (٣/ ١٤٥)](https://shamela.ws/book/9767/1376)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Yunus",
+    "Yunusa",
+    "Younous"
+   ],
+   "arabic": "يونس",
+   "gender": "m",
+   "meaning": "The name of the Prophet Yunus (Jonah).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Isa",
+    "Issa",
+    "Isah"
+   ],
+   "arabic": "عيسى",
+   "gender": "m",
+   "meaning": "The name of the Prophet Isa (Jesus).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "عيسى بن عقيل الثقفي",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ٦٣٣)](https://shamela.ws/book/9767/2376)"
+    },
+    {
+     "arabic_heading": "عيسى بن لقيم العبسي",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ٦٣٣)](https://shamela.ws/book/9767/2376)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Yahya",
+    "Yahaya",
+    "Yaya",
+    "Yahia"
+   ],
+   "arabic": "يحيى",
+   "gender": "m",
+   "meaning": "He lives; the name of the Prophet Yahya (John).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "يحيى بن سعيد",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٥٥٧)](https://shamela.ws/book/9767/3521)"
+    },
+    {
+     "arabic_heading": "يحيى بن صيفي",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٥٥٨)](https://shamela.ws/book/9767/3522)"
+    },
+    {
+     "arabic_heading": "يحيى بن عبد الرحمن:",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٥٥٨)](https://shamela.ws/book/9767/3522)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Zakariyya",
+    "Zakariya",
+    "Zakari",
+    "Zakaria"
+   ],
+   "arabic": "زكريا",
+   "gender": "m",
+   "meaning": "The name of the Prophet Zakariyya (Zechariah).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Nuh",
+    "Nuhu",
+    "Nouhou",
+    "Nooh"
+   ],
+   "arabic": "نوح",
+   "gender": "m",
+   "meaning": "The name of the Prophet Nuh (Noah).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "نوح بن مخلد الضبعي",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٣٧٨)](https://shamela.ws/book/9767/3342)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Adam",
+    "Adamu",
+    "Adama"
+   ],
+   "arabic": "آدم",
+   "gender": "m",
+   "meaning": "The name of the Prophet Adam.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Idris",
+    "Idrissa",
+    "Idrisu",
+    "Idriss"
+   ],
+   "arabic": "إدريس",
+   "gender": "m",
+   "meaning": "The name of the Prophet Idris.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ilyas",
+    "Iliyasu",
+    "Ilyasu",
+    "Elias"
+   ],
+   "arabic": "إلياس",
+   "gender": "m",
+   "meaning": "The name of the Prophet Ilyas (Elijah).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ayyub",
+    "Ayub",
+    "Ayuba",
+    "Ayouba"
+   ],
+   "arabic": "أيوب",
+   "gender": "m",
+   "meaning": "The name of the Prophet Ayyub (Job).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "ايوب بن بشير",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٣٢٧)](https://shamela.ws/book/9767/312)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Shuaib",
+    "Shuaibu",
+    "Shuayb",
+    "Chouaibou"
+   ],
+   "arabic": "شعيب",
+   "gender": "m",
+   "meaning": "The name of the Prophet Shuayb.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Salih",
+    "Salihu",
+    "Saleh",
+    "Salihou"
+   ],
+   "arabic": "صالح",
+   "gender": "m",
+   "meaning": "Righteous; the name of the Prophet Salih.",
+   "sources": [
+    "[لسان العرب (٢/ ٥١٦)](https://shamela.ws/book/1687/1320)",
+    "[معجم مقاييس اللغة (٣/ ٣٠٣)](https://shamela.ws/book/21710/1371)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Luqman",
+    "Lukman",
+    "Lukmon",
+    "Lokman"
+   ],
+   "arabic": "لقمان",
+   "gender": "m",
+   "meaning": "The name of Luqman the wise, in the Quran.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "لقمان بن شبة",
+     "source": "[الإصابة في تمييز الصحابة (٥/ ٥٠٧)](https://shamela.ws/book/9767/2889)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Jibril",
+    "Jibrin",
+    "Djibril",
+    "Jubril"
+   ],
+   "arabic": "جبريل",
+   "gender": "m",
+   "meaning": "The name of the angel Jibril (Gabriel).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Bilal",
+    "Bilali",
+    "Bilaal"
+   ],
+   "arabic": "بلال",
+   "gender": "m",
+   "meaning": "Moisture, freshness.",
+   "sources": [
+    "[لسان العرب (١١/ ٦٣)](https://shamela.ws/book/1687/5245)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "بلال بن الحارث",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٤٥٤)](https://shamela.ws/book/9767/439)"
+    },
+    {
+     "arabic_heading": "بلال بن رباح الحبشي",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٤٥٥)](https://shamela.ws/book/9767/440)"
+    },
+    {
+     "arabic_heading": "بلال بن سعد",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٤٥٦)](https://shamela.ws/book/9767/441)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hamza",
+    "Hamzah",
+    "Hamzat"
+   ],
+   "arabic": "حمزة",
+   "gender": "m",
+   "meaning": "Strong, firm.",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ١٠٣)](https://shamela.ws/book/21710/663)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "حمزة بن الحمير",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ١٠٥)](https://shamela.ws/book/9767/796)"
+    },
+    {
+     "arabic_heading": "حمزة بن عبد المطلب»",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ١٠٥)](https://shamela.ws/book/9767/796)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Anas",
+    "Anasu"
+   ],
+   "arabic": "أنس",
+   "gender": "m",
+   "meaning": "Friendliness, warm companionship.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "انس بن معاذ",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٢٨١)](https://shamela.ws/book/9767/266)"
+    },
+    {
+     "arabic_heading": "انس بن النضر:",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٢٨١)](https://shamela.ws/book/9767/266)"
+    },
+    {
+     "arabic_heading": "انس بن هزلة",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٢٨١)](https://shamela.ws/book/9767/266)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Zubair",
+    "Zubayr",
+    "Zubairu",
+    "Zoubeirou"
+   ],
+   "arabic": "الزبير",
+   "gender": "m",
+   "meaning": "Strong, firm.",
+   "sources": [
+    "[لسان العرب (٤/ ٣١٥)](https://shamela.ws/book/1687/2275)",
+    "[القاموس المحيط (ص ٣٩٨)](https://shamela.ws/book/7283/374)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "الزبير بن عبد الله الكلابي",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ٤٥٧)](https://shamela.ws/book/9767/1148)"
+    },
+    {
+     "arabic_heading": "الزبير بن العوام",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ٤٥٧)](https://shamela.ws/book/9767/1148)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Talha",
+    "Talhah",
+    "Talhatu"
+   ],
+   "arabic": "طلحة",
+   "gender": "m",
+   "meaning": "A kind of acacia tree.",
+   "sources": [
+    "[معجم مقاييس اللغة (٣/ ٤١٨)](https://shamela.ws/book/21710/1484)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "طلحة بن ابي قتادة",
+     "source": "[الإصابة في تمييز الصحابة (٣/ ٤٣٤)](https://shamela.ws/book/9767/1665)"
+    },
+    {
+     "arabic_heading": "طلحة بن مالك الخزاعي",
+     "source": "[الإصابة في تمييز الصحابة (٣/ ٤٣٤)](https://shamela.ws/book/9767/1665)"
+    },
+    {
+     "arabic_heading": "طلحة بن معاوية» :",
+     "source": "[الإصابة في تمييز الصحابة (٣/ ٤٣٤)](https://shamela.ws/book/9767/1665)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Saad",
+    "Sa'ad",
+    "Saadu"
+   ],
+   "arabic": "سعد",
+   "gender": "m",
+   "meaning": "Good fortune.",
+   "sources": [
+    "[القاموس المحيط (ص ٢٨٩)](https://shamela.ws/book/7283/265)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "سعد بن عمرو الانصاري",
+     "source": "[الإصابة في تمييز الصحابة (٣/ ٥٩)](https://shamela.ws/book/9767/1290)"
+    },
+    {
+     "arabic_heading": "سعد بن عمير",
+     "source": "[الإصابة في تمييز الصحابة (٣/ ٦٠)](https://shamela.ws/book/9767/1291)"
+    },
+    {
+     "arabic_heading": "سعد بن الفاكه",
+     "source": "[الإصابة في تمييز الصحابة (٣/ ٦٠)](https://shamela.ws/book/9767/1291)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Said",
+    "Saeed",
+    "Saidu",
+    "Seydou",
+    "Sayeed"
+   ],
+   "arabic": "سعيد",
+   "gender": "m",
+   "meaning": "Happy, fortunate.",
+   "sources": [
+    "[القاموس المحيط (ص ٢٦٦)](https://shamela.ws/book/7283/242)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "سعيد بن ابي سعيد:",
+     "source": "[الإصابة في تمييز الصحابة (٣/ ٢٣٤)](https://shamela.ws/book/9767/1465)"
+    },
+    {
+     "arabic_heading": "سعيد بن سهيل:",
+     "source": "[الإصابة في تمييز الصحابة (٣/ ٢٣٥)](https://shamela.ws/book/9767/1466)"
+    },
+    {
+     "arabic_heading": "سعيد بن العاص:",
+     "source": "[الإصابة في تمييز الصحابة (٣/ ٢٣٥)](https://shamela.ws/book/9767/1466)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Khalid",
+    "Khaled",
+    "Halidu",
+    "Halid"
+   ],
+   "arabic": "خالد",
+   "gender": "m",
+   "meaning": "Everlasting.",
+   "sources": [
+    "[لسان العرب (٣/ ١٦٤)](https://shamela.ws/book/1687/1606)",
+    "[معجم مقاييس اللغة (٢/ ٢٠٧)](https://shamela.ws/book/21710/767)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "خالد بن الوليد الانصاري",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ٢١٩)](https://shamela.ws/book/9767/910)"
+    },
+    {
+     "arabic_heading": "خالد بن يزيد بن حارثة",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ٢٢٠)](https://shamela.ws/book/9767/911)"
+    },
+    {
+     "arabic_heading": "خالد بن يزيد المدني",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ٢٢٠)](https://shamela.ws/book/9767/911)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Bashir",
+    "Bashiru",
+    "Bachir",
+    "Basheer"
+   ],
+   "arabic": "بشير",
+   "gender": "m",
+   "meaning": "Bearer of good news.",
+   "sources": [
+    "[القاموس المحيط (ص ٣٥١)](https://shamela.ws/book/7283/327)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "بشير بن سعد",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٤٤٢)](https://shamela.ws/book/9767/427)"
+    },
+    {
+     "arabic_heading": "بشير بن عبد الله الانصاري الخزرجي",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٤٤٣)](https://shamela.ws/book/9767/428)"
+    },
+    {
+     "arabic_heading": "بشير\nبن عبد المنذر الانصاري",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٤٤٣)](https://shamela.ws/book/9767/428)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Nasir",
+    "Nasiru",
+    "Nassir",
+    "Nasser"
+   ],
+   "arabic": "ناصر",
+   "gender": "m",
+   "meaning": "Helper, supporter.",
+   "sources": [
+    "[لسان العرب (٥/ ٢١٠)](https://shamela.ws/book/1687/2794)",
+    "[القاموس المحيط (ص ٤٨٣)](https://shamela.ws/book/7283/459)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Mansur",
+    "Mansour",
+    "Mansuru",
+    "Monsuru"
+   ],
+   "arabic": "منصور",
+   "gender": "m",
+   "meaning": "Helped to victory.",
+   "sources": [
+    "[القاموس المحيط (ص ٤٨٣)](https://shamela.ws/book/7283/459)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Rashid",
+    "Rasheed",
+    "Rashidi",
+    "Rachid"
+   ],
+   "arabic": "رشيد",
+   "gender": "m",
+   "meaning": "Rightly guided.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "رشيد بن علاج الثقفي:",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ٤٠٤)](https://shamela.ws/book/9767/1095)"
+    },
+    {
+     "arabic_heading": "رشيد بن مالك",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ٤٠٥)](https://shamela.ws/book/9767/1096)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Kabir",
+    "Kabiru",
+    "Kabeer"
+   ],
+   "arabic": "كبير",
+   "gender": "m",
+   "meaning": "Great.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ١٥٣)](https://shamela.ws/book/21710/2205)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Habib",
+    "Habibu",
+    "Habeeb"
+   ],
+   "arabic": "حبيب",
+   "gender": "m",
+   "meaning": "Beloved.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "حبيب بن بديل:",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ١٣)](https://shamela.ws/book/9767/704)"
+    },
+    {
+     "arabic_heading": "حبيب بن الحارث",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ١٤)](https://shamela.ws/book/9767/705)"
+    },
+    {
+     "arabic_heading": "حبيب بن حباشة",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ١٥)](https://shamela.ws/book/9767/706)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Jamil",
+    "Jamilu",
+    "Jameel"
+   ],
+   "arabic": "جميل",
+   "gender": "m",
+   "meaning": "Handsome, beautiful.",
+   "sources": [
+    "[القاموس المحيط (ص ٩٧٩)](https://shamela.ws/book/7283/955)",
+    "[معجم مقاييس اللغة (١/ ٤٨١)](https://shamela.ws/book/21710/524)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "جميل بن عامر",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٦٠٤)](https://shamela.ws/book/9767/589)"
+    },
+    {
+     "arabic_heading": "جميل بن معمر",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٦٠٥)](https://shamela.ws/book/9767/590)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Jamiu",
+    "Jami",
+    "Jamiou"
+   ],
+   "arabic": "جامع",
+   "gender": "m",
+   "meaning": "One who gathers and unites.",
+   "sources": [
+    "[القاموس المحيط (ص ٧١٠)](https://shamela.ws/book/7283/686)",
+    "[لسان العرب (٨/ ٥٣)](https://shamela.ws/book/1687/3901)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Mubarak",
+    "Mubaraku",
+    "Moubarak"
+   ],
+   "arabic": "مبارك",
+   "gender": "m",
+   "meaning": "Blessed.",
+   "sources": [
+    "[لسان العرب (١٠/ ٣٩٧)](https://shamela.ws/book/1687/5066)",
+    "[معجم مقاييس اللغة (١/ ٢٢٧)](https://shamela.ws/book/21710/271)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Mukhtar",
+    "Muktar",
+    "Moctar",
+    "Mouctar"
+   ],
+   "arabic": "مختار",
+   "gender": "m",
+   "meaning": "Chosen.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Murtala",
+    "Murtada",
+    "Mourtada",
+    "Murtadha"
+   ],
+   "arabic": "مرتضى",
+   "gender": "m",
+   "meaning": "Approved; chosen with pleasure.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Lawal",
+    "Lawan",
+    "Awwal"
+   ],
+   "arabic": "الأول",
+   "gender": "m",
+   "meaning": "The first.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Sani",
+    "Thani",
+    "Saani"
+   ],
+   "arabic": "الثاني",
+   "gender": "m",
+   "meaning": "The second.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Salisu",
+    "Thalith",
+    "Salis"
+   ],
+   "arabic": "الثالث",
+   "gender": "m",
+   "meaning": "The third.",
+   "sources": [
+    "[لسان العرب (٢/ ١٢١)](https://shamela.ws/book/1687/925)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Rabiu",
+    "Rabi",
+    "Rabi'u"
+   ],
+   "arabic": "ربيع",
+   "gender": "m",
+   "meaning": "Spring (the season).",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ٤٧٩)](https://shamela.ws/book/21710/1039)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Khamis",
+    "Hamisu",
+    "Kamisu"
+   ],
+   "arabic": "خميس",
+   "gender": "m",
+   "meaning": "Thursday; also an army in five parts.",
+   "sources": [
+    "[القاموس المحيط (ص ٥٤٢)](https://shamela.ws/book/7283/518)",
+    "[معجم مقاييس اللغة (٢/ ٢١٧)](https://shamela.ws/book/21710/777)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Tajudeen",
+    "Tajuddin",
+    "Tajudin",
+    "Tajouddine"
+   ],
+   "arabic": "تاج الدين",
+   "gender": "m",
+   "meaning": "Crown of the faith.",
+   "sources": [
+    "[لسان العرب (٢/ ٢١٩)](https://shamela.ws/book/1687/1023)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Nurudeen",
+    "Nuruddin",
+    "Nurudin",
+    "Nourredine"
+   ],
+   "arabic": "نور الدين",
+   "gender": "m",
+   "meaning": "Light of the faith.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٣٦٨)](https://shamela.ws/book/21710/2418)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Kamaldeen",
+    "Kamaluddin",
+    "Kamaldin"
+   ],
+   "arabic": "كمال الدين",
+   "gender": "m",
+   "meaning": "Perfection of the faith.",
+   "sources": [
+    "[لسان العرب (١١/ ٥٩٨)](https://shamela.ws/book/1687/5776)",
+    "[معجم مقاييس اللغة (٥/ ١٣٩)](https://shamela.ws/book/21710/2191)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Saifullah",
+    "Saifullahi",
+    "Sayfullah"
+   ],
+   "arabic": "سيف الله",
+   "gender": "m",
+   "meaning": "Sword of Allah.",
+   "sources": [
+    "[معجم مقاييس اللغة (٣/ ١٢١)](https://shamela.ws/book/21710/1190)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Sadiq",
+    "Sodiq",
+    "Sadik",
+    "Sadiku",
+    "Sodik"
+   ],
+   "arabic": "صادق",
+   "gender": "m",
+   "meaning": "Truthful.",
+   "sources": [
+    "[لسان العرب (١٠/ ١٩٦)](https://shamela.ws/book/1687/4866)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Tawfiq",
+    "Taofeek",
+    "Taufiq",
+    "Toufik",
+    "Tofik"
+   ],
+   "arabic": "توفيق",
+   "gender": "m",
+   "meaning": "Success granted by Allah.",
+   "sources": [
+    "[لسان العرب (١٠/ ٣٨٢)](https://shamela.ws/book/1687/5051)",
+    "[معجم مقاييس اللغة (٦/ ١٢٨)](https://shamela.ws/book/21710/2661)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hakim",
+    "Hakeem",
+    "Akeem",
+    "Akim"
+   ],
+   "arabic": "حكيم",
+   "gender": "m",
+   "meaning": "Wise.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "حكيم بن عامر العبدي",
+     "source": "[الإصابة في تمييز الصحابة (٢/ ٩٩)](https://shamela.ws/book/9767/790)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Aziz",
+    "Azeez",
+    "Azizi"
+   ],
+   "arabic": "عزيز",
+   "gender": "m",
+   "meaning": "Mighty; dear.",
+   "sources": [
+    "[لسان العرب (٥/ ٣٧٤)](https://shamela.ws/book/1687/2958)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Latif",
+    "Lateef",
+    "Latifu"
+   ],
+   "arabic": "لطيف",
+   "gender": "m",
+   "meaning": "Gentle, kind.",
+   "sources": [
+    "[لسان العرب (٩/ ٣١٦)](https://shamela.ws/book/1687/4623)",
+    "[معجم مقاييس اللغة (٥/ ٢٥٠)](https://shamela.ws/book/21710/2301)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ghani",
+    "Ganiyu",
+    "Gani"
+   ],
+   "arabic": "غني",
+   "gender": "m",
+   "meaning": "Rich; free of need.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Wasiu",
+    "Wasi",
+    "Wasiou"
+   ],
+   "arabic": "واسع",
+   "gender": "m",
+   "meaning": "Vast, generous.",
+   "sources": [
+    "[لسان العرب (٨/ ٣٩٢)](https://shamela.ws/book/1687/4240)",
+    "[لسان العرب (٨/ ٣٩٣)](https://shamela.ws/book/1687/4241)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Rafiu",
+    "Rafi",
+    "Rafiou"
+   ],
+   "arabic": "رفيع",
+   "gender": "m",
+   "meaning": "Exalted, high in rank.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Kazim",
+    "Kazeem",
+    "Kasim Kazim"
+   ],
+   "arabic": "كاظم",
+   "gender": "m",
+   "meaning": "One who holds back his anger.",
+   "sources": [
+    "[لسان العرب (١٢/ ٥١٩)](https://shamela.ws/book/1687/6432)",
+    "[معجم مقاييس اللغة (٥/ ١٨٤)](https://shamela.ws/book/21710/2236)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Jalil",
+    "Jelili",
+    "Jaleel"
+   ],
+   "arabic": "جليل",
+   "gender": "m",
+   "meaning": "Majestic, great.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Mustafa",
+    "Mustapha",
+    "Moustapha",
+    "Mustafah"
+   ],
+   "arabic": "مصطفى",
+   "gender": "m",
+   "meaning": "Chosen, selected.",
+   "sources": [
+    "[معجم مقاييس اللغة (٣/ ٢٩٢)](https://shamela.ws/book/21710/1360)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Faruq",
+    "Faruk",
+    "Farouk",
+    "Faruku"
+   ],
+   "arabic": "فاروق",
+   "gender": "m",
+   "meaning": "One who tells truth from falsehood.",
+   "sources": [
+    "[معجم مقاييس اللغة (٤/ ٤٩٣)](https://shamela.ws/book/21710/2033)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Amin",
+    "Ameen",
+    "Aminu",
+    "Amine"
+   ],
+   "arabic": "أمين",
+   "gender": "m",
+   "meaning": "Trustworthy.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Shehu",
+    "Shaykh",
+    "Sheikh",
+    "Cheikh"
+   ],
+   "arabic": "شيخ",
+   "gender": "m",
+   "meaning": "Elder; a respected scholar.",
+   "sources": [
+    "[لسان العرب (٣/ ٣١)](https://shamela.ws/book/1687/1473)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Abbas",
+    "Abbasi"
+   ],
+   "arabic": "عباس",
+   "gender": "m",
+   "meaning": "Stern, lion-like.",
+   "sources": [
+    "[معجم مقاييس اللغة (٤/ ٢١٠)](https://shamela.ws/book/21710/1751)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Jafar",
+    "Ja'far",
+    "Jafaru",
+    "Djafar"
+   ],
+   "arabic": "جعفر",
+   "gender": "m",
+   "meaning": "A stream, a small river.",
+   "sources": [
+    "[معجم مقاييس اللغة (١/ ١٤٧)](https://shamela.ws/book/21710/191)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "جعفر بن ابي الحكم",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٥٩٠)](https://shamela.ws/book/9767/575)"
+    },
+    {
+     "arabic_heading": "جعفر بن ابي سفيان",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٥٩١)](https://shamela.ws/book/9767/576)"
+    },
+    {
+     "arabic_heading": "جعفر بن ابي طالب",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٥٩٢)](https://shamela.ws/book/9767/577)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ammar",
+    "Amar"
+   ],
+   "arabic": "عمار",
+   "gender": "m",
+   "meaning": "Long-lived; one who builds and keeps things thriving.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "عمار بن حميد",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ٤٧٢)](https://shamela.ws/book/9767/2215)"
+    },
+    {
+     "arabic_heading": "عمار بن زياد بن السكن",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ٤٧٢)](https://shamela.ws/book/9767/2215)"
+    },
+    {
+     "arabic_heading": "عمار بن عبيد الخثعمي",
+     "source": "[الإصابة في تمييز الصحابة (٤/ ٤٧٢)](https://shamela.ws/book/9767/2215)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Mujahid",
+    "Moudjahid"
+   ],
+   "arabic": "مجاهد",
+   "gender": "m",
+   "meaning": "One who strives.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Muhsin",
+    "Mohsin",
+    "Mouhsine"
+   ],
+   "arabic": "محسن",
+   "gender": "m",
+   "meaning": "One who does good.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Munir",
+    "Muniru",
+    "Mounir"
+   ],
+   "arabic": "منير",
+   "gender": "m",
+   "meaning": "Radiant, shining.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٣٦٨)](https://shamela.ws/book/21710/2418)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Naim",
+    "Naeem",
+    "Naimu"
+   ],
+   "arabic": "نعيم",
+   "gender": "m",
+   "meaning": "Bliss, comfort.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٤٤٦)](https://shamela.ws/book/21710/2496)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "نعيم بن اوس الداري:",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٣٥٩)](https://shamela.ws/book/9767/3323)"
+    },
+    {
+     "arabic_heading": "نعيم بن اوس الرهاوي",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٣٦٠)](https://shamela.ws/book/9767/3324)"
+    },
+    {
+     "arabic_heading": "نعيم بن بدر التميمي",
+     "source": "[الإصابة في تمييز الصحابة (٦/ ٣٦٠)](https://shamela.ws/book/9767/3324)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Qasim",
+    "Kasim",
+    "Kassim",
+    "Kassoum"
+   ],
+   "arabic": "قاسم",
+   "gender": "m",
+   "meaning": "One who divides and shares out.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٨٦)](https://shamela.ws/book/21710/2139)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Sharif",
+    "Sherif",
+    "Sharifu",
+    "Cherif"
+   ],
+   "arabic": "شريف",
+   "gender": "m",
+   "meaning": "Noble.",
+   "sources": [
+    "[لسان العرب (٩/ ١٦٩)](https://shamela.ws/book/1687/4476)",
+    "[معجم مقاييس اللغة (٣/ ٢٦٣)](https://shamela.ws/book/21710/1331)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Shakir",
+    "Shakiru",
+    "Chakir"
+   ],
+   "arabic": "شاكر",
+   "gender": "m",
+   "meaning": "Thankful.",
+   "sources": [
+    "[لسان العرب (٤/ ٤٢٧)](https://shamela.ws/book/1687/2387)",
+    "[معجم مقاييس اللغة (٣/ ٢٠٧)](https://shamela.ws/book/21710/1275)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Thabit",
+    "Sabitu",
+    "Tabit"
+   ],
+   "arabic": "ثابت",
+   "gender": "m",
+   "meaning": "Firm, steadfast.",
+   "sources": [
+    "[لسان العرب (٢/ ١٩)](https://shamela.ws/book/1687/823)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "ثابت بن رويفع",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٥٠٤)](https://shamela.ws/book/9767/489)"
+    },
+    {
+     "arabic_heading": "ثابت بن زيد الحارثي",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٥٠٥)](https://shamela.ws/book/9767/490)"
+    },
+    {
+     "arabic_heading": "ثابت بن زيد",
+     "source": "[الإصابة في تمييز الصحابة (١/ ٥٠٥)](https://shamela.ws/book/9767/490)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ridwan",
+    "Ridwanu",
+    "Rilwan",
+    "Redouane"
+   ],
+   "arabic": "رضوان",
+   "gender": "m",
+   "meaning": "Contentment, good pleasure.",
+   "sources": [
+    "[لسان العرب (١٤/ ٣٢٣)](https://shamela.ws/book/1687/7447)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Aisha",
+    "Aishah",
+    "Aishat",
+    "Aishatu",
+    "Aisatu",
+    "Ayesha",
+    "Aysha",
+    "Aicha",
+    "Ayşe",
+    "A'isha"
+   ],
+   "arabic": "عائشة",
+   "gender": "f",
+   "meaning": "Living, full of life.",
+   "sources": [
+    "[لسان العرب (٦/ ٣٢١)](https://shamela.ws/book/1687/3333)",
+    "[لسان العرب (٦/ ٣٢٢)](https://shamela.ws/book/1687/3334)"
+   ],
+   "bearers": [
+    {
+     "name": "Aisha bint Abi Bakr",
+     "note": "Mother of the Believers, wife of the Prophet ﷺ, and among the most learned of the Companions.",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٣٤)](https://shamela.ws/book/9767/4147)"
+    },
+    {
+     "name": "Aisha bint Abi Sufyan al-Ansariyya",
+     "note": "A Companion from Banu Abd al-Ashhal, named among the women who gave the pledge.",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٣٦)](https://shamela.ws/book/9767/4149)"
+    }
+   ],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "عائشة بنت ابي سفيان",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٣٦)](https://shamela.ws/book/9767/4149)"
+    },
+    {
+     "arabic_heading": "عائشة بنت شيبة",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٣٦)](https://shamela.ws/book/9767/4149)"
+    },
+    {
+     "arabic_heading": "عائشة بنت عبد الرحمن",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٣٦)](https://shamela.ws/book/9767/4149)"
+    }
+   ],
+   "review_note": "Hand-researched via Shamela MCP on 19 Nov 2026. Check: (1) the root entry for عيش in Lisan al-Arab supports 'living'; (2) both bearers' entries in al-Isabah; (3) the English wording. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Fatima",
+    "Fatimah",
+    "Fatimat",
+    "Fatimatu",
+    "Fatoumata",
+    "Fatou",
+    "Fadimatou",
+    "Fatma"
+   ],
+   "arabic": "فاطمة",
+   "gender": "f",
+   "meaning": "One who weans; one kept from harm.",
+   "sources": [
+    "[لسان العرب (١٢/ ٤٥٤)](https://shamela.ws/book/1687/6367)",
+    "[معجم مقاييس اللغة (٤/ ٥١٠)](https://shamela.ws/book/21710/2050)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "فاطمة بنت سودة",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٧٢)](https://shamela.ws/book/9767/4185)"
+    },
+    {
+     "arabic_heading": "فاطمة بنت شريح الكلابية:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٧٢)](https://shamela.ws/book/9767/4185)"
+    },
+    {
+     "arabic_heading": "فاطمة بنت شريك بن سحماء:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٧٢)](https://shamela.ws/book/9767/4185)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Khadijah",
+    "Khadija",
+    "Khadijat",
+    "Kadijatu",
+    "Hadiza",
+    "Adiza",
+    "Hadijat",
+    "Khadidja"
+   ],
+   "arabic": "خديجة",
+   "gender": "f",
+   "meaning": "Born early (before term).",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ١٦٤)](https://shamela.ws/book/21710/724)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "خديجة بنت الحصين",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٩٩)](https://shamela.ws/book/9767/4012)"
+    },
+    {
+     "arabic_heading": "خديجة بنت خويلد",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٩٩)](https://shamela.ws/book/9767/4012)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Maryam",
+    "Mariam",
+    "Mariama",
+    "Mariamu",
+    "Maryamu",
+    "Mariem"
+   ],
+   "arabic": "مريم",
+   "gender": "f",
+   "meaning": "The name of Maryam (Mary), mother of the Prophet Isa.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "مريم بنت اياس الانصارية:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣١٥)](https://shamela.ws/book/9767/4228)"
+    },
+    {
+     "arabic_heading": "مريم بنت ابي سفيان الانصارية:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣١٥)](https://shamela.ws/book/9767/4228)"
+    },
+    {
+     "arabic_heading": "مريم بنت عثمان الانصارية:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣١٥)](https://shamela.ws/book/9767/4228)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Zainab",
+    "Zaynab",
+    "Zeinab",
+    "Zenabu",
+    "Zainabu"
+   ],
+   "arabic": "زينب",
+   "gender": "f",
+   "meaning": "The name of a fragrant tree.",
+   "sources": [
+    "[لسان العرب (١/ ٤٥٣)](https://shamela.ws/book/1687/453)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "زينب بنت صيفي",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٦٠)](https://shamela.ws/book/9767/4073)"
+    },
+    {
+     "arabic_heading": "زينب بنت عامر",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٦١)](https://shamela.ws/book/9767/4074)"
+    },
+    {
+     "arabic_heading": "زينب بنت عبد الله",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٦١)](https://shamela.ws/book/9767/4074)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hawwa",
+    "Hauwa",
+    "Hawa",
+    "Awa",
+    "Hawaou"
+   ],
+   "arabic": "حواء",
+   "gender": "f",
+   "meaning": "The name of Hawwa (Eve), the first woman.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "حواء بنت يزيد",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٩٠)](https://shamela.ws/book/9767/4003)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Amina",
+    "Aminah",
+    "Aminat",
+    "Aminatu",
+    "Aminata",
+    "Ameenah"
+   ],
+   "arabic": "آمنة",
+   "gender": "f",
+   "meaning": "Safe, secure.",
+   "sources": [
+    "[لسان العرب (١٣/ ٢١)](https://shamela.ws/book/1687/6584)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "امنة بنت ابي الحكم",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٤)](https://shamela.ws/book/9767/3917)"
+    },
+    {
+     "arabic_heading": "امنة بنت خلف الاسلمية",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٤)](https://shamela.ws/book/9767/3917)"
+    },
+    {
+     "arabic_heading": "امنة بنت ابي الخيار",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٤)](https://shamela.ws/book/9767/3917)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Halima",
+    "Halimah",
+    "Halimat",
+    "Alimatou",
+    "Halimatu"
+   ],
+   "arabic": "حليمة",
+   "gender": "f",
+   "meaning": "Gentle, patient.",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ٩٣)](https://shamela.ws/book/21710/653)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "حليمة بنت عروة",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٨٨)](https://shamela.ws/book/9767/4001)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hafsa",
+    "Hafsah",
+    "Hafsat",
+    "Hafsatu",
+    "Afsatou"
+   ],
+   "arabic": "حفصة",
+   "gender": "f",
+   "meaning": "A young lioness.",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ٨٦)](https://shamela.ws/book/21710/646)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "حفصة بنت حاطب",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٨٥)](https://shamela.ws/book/9767/3998)"
+    },
+    {
+     "arabic_heading": "حفصة بنت عمر بن الخطاب",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٨٥)](https://shamela.ws/book/9767/3998)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ruqayyah",
+    "Ruqaya",
+    "Rukayat",
+    "Rukaiya",
+    "Rakiya",
+    "Rukayya"
+   ],
+   "arabic": "رقية",
+   "gender": "f",
+   "meaning": "Rising, ascending.",
+   "sources": [
+    "[القاموس المحيط (ص ١٢٩٠)](https://shamela.ws/book/7283/1266)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "رقية بنت زيد",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٣٧)](https://shamela.ws/book/9767/4050)"
+    },
+    {
+     "arabic_heading": "رقية بنت كعب الاسلمية»",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٣٧)](https://shamela.ws/book/9767/4050)"
+    },
+    {
+     "arabic_heading": "رقية بنت سيد البشر صلى الله عليه وسلم:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٣٨)](https://shamela.ws/book/9767/4051)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Sakinah",
+    "Sakina",
+    "Sekinat",
+    "Sakinat"
+   ],
+   "arabic": "سكينة",
+   "gender": "f",
+   "meaning": "Tranquillity, calm.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "سكينة بنت ابي وقاص",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٨٠)](https://shamela.ws/book/9767/4093)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Rahma",
+    "Rahmah",
+    "Rahmat",
+    "Ramat",
+    "Ramatu",
+    "Ramota",
+    "Rahamatu"
+   ],
+   "arabic": "رحمة",
+   "gender": "f",
+   "meaning": "Mercy.",
+   "sources": [
+    "[لسان العرب (١٢/ ٢٣٣)](https://shamela.ws/book/1687/6148)",
+    "[معجم مقاييس اللغة (٢/ ٤٩٨)](https://shamela.ws/book/21710/1058)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Habiba",
+    "Habibah",
+    "Habibat",
+    "Habibatu"
+   ],
+   "arabic": "حبيبة",
+   "gender": "f",
+   "meaning": "Beloved.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "حبيبة بنت شريق",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٨٢)](https://shamela.ws/book/9767/3995)"
+    },
+    {
+     "arabic_heading": "حبيبة بنت شريك",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٨٣)](https://shamela.ws/book/9767/3996)"
+    },
+    {
+     "arabic_heading": "حبيبة بنت الضحاك بن سفيان",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٨٣)](https://shamela.ws/book/9767/3996)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Basira",
+    "Basirah",
+    "Basirat",
+    "Bassirat"
+   ],
+   "arabic": "بصيرة",
+   "gender": "f",
+   "meaning": "Insight, clear sight.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Kifayah",
+    "Kafayat",
+    "Kifaya"
+   ],
+   "arabic": "كفاية",
+   "gender": "f",
+   "meaning": "Sufficiency.",
+   "sources": [
+    "[لسان العرب (١٥/ ٢٢٥)](https://shamela.ws/book/1687/7836)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Baraka",
+    "Barakah",
+    "Barakat"
+   ],
+   "arabic": "بركة",
+   "gender": "f",
+   "meaning": "Blessing.",
+   "sources": [
+    "[لسان العرب (١٠/ ٣٩٧)](https://shamela.ws/book/1687/5066)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "بركة بنت يسار",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٤٧)](https://shamela.ws/book/9767/3960)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Tayyiba",
+    "Tayyibah",
+    "Taibat",
+    "Taiba",
+    "Toyibat"
+   ],
+   "arabic": "طيبة",
+   "gender": "f",
+   "meaning": "Good, pure.",
+   "sources": [
+    "[لسان العرب (١/ ٥٦٣)](https://shamela.ws/book/1687/563)",
+    "[لسان العرب (١/ ٥٦٤)](https://shamela.ws/book/1687/564)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "طيبة بنت النعمان:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٢٤)](https://shamela.ws/book/9767/4137)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Rafia",
+    "Rafiah",
+    "Rafiat",
+    "Rofiat"
+   ],
+   "arabic": "رفيعة",
+   "gender": "f",
+   "meaning": "Exalted, high in rank.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Majida",
+    "Majidah",
+    "Mujidat",
+    "Majidat"
+   ],
+   "arabic": "مجيدة",
+   "gender": "f",
+   "meaning": "Glorious.",
+   "sources": [
+    "[لسان العرب (٣/ ٣٩٦)](https://shamela.ws/book/1687/1838)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Latifa",
+    "Latifah",
+    "Latifat"
+   ],
+   "arabic": "لطيفة",
+   "gender": "f",
+   "meaning": "Gentle, kind.",
+   "sources": [
+    "[لسان العرب (٩/ ٣١٦)](https://shamela.ws/book/1687/4623)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Aziza",
+    "Azizah",
+    "Azizat"
+   ],
+   "arabic": "عزيزة",
+   "gender": "f",
+   "meaning": "Precious, dear.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "عزيزة بنت ابي تجراة",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٣٩)](https://shamela.ws/book/9767/4152)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Jamila",
+    "Jamilah",
+    "Jamilat",
+    "Jamilatu",
+    "Djamila"
+   ],
+   "arabic": "جميلة",
+   "gender": "f",
+   "meaning": "Beautiful.",
+   "sources": [
+    "[القاموس المحيط (ص ٩٧٩)](https://shamela.ws/book/7283/955)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "جميلة بنت عبد الله",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٧٠)](https://shamela.ws/book/9767/3983)"
+    },
+    {
+     "arabic_heading": "جميلة بنت عبد العزى",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٧١)](https://shamela.ws/book/9767/3984)"
+    },
+    {
+     "arabic_heading": "جميلة بنت عمر بن الخطاب",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٧١)](https://shamela.ws/book/9767/3984)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hamida",
+    "Hamidah",
+    "Hamidat"
+   ],
+   "arabic": "حميدة",
+   "gender": "f",
+   "meaning": "Praiseworthy.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Rashida",
+    "Rashidah",
+    "Rasheedat",
+    "Rachida"
+   ],
+   "arabic": "رشيدة",
+   "gender": "f",
+   "meaning": "Rightly guided.",
+   "sources": [
+    "[لسان العرب (٣/ ١٧٥)](https://shamela.ws/book/1687/1617)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Saadatu",
+    "Saadat",
+    "Sa'adah",
+    "Saada"
+   ],
+   "arabic": "سعادة",
+   "gender": "f",
+   "meaning": "Happiness.",
+   "sources": [
+    "[القاموس المحيط (ص ٢٦٦)](https://shamela.ws/book/7283/242)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Nafisa",
+    "Nafisah",
+    "Nafisat",
+    "Nafisatu"
+   ],
+   "arabic": "نفيسة",
+   "gender": "f",
+   "meaning": "Precious.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٤٦٠)](https://shamela.ws/book/21710/2510)",
+    "[القاموس المحيط (ص ٥٧٨)](https://shamela.ws/book/7283/554)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "نفيسة بنت امية:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٣٦)](https://shamela.ws/book/9767/4249)"
+    },
+    {
+     "arabic_heading": "نفيسة بنت ثعلبة",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٣٦)](https://shamela.ws/book/9767/4249)"
+    },
+    {
+     "arabic_heading": "نفيسة بنت عمرو",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٣٦)](https://shamela.ws/book/9767/4249)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Safiya",
+    "Safiyyah",
+    "Safiyat",
+    "Sofiyat",
+    "Safiatou"
+   ],
+   "arabic": "صفية",
+   "gender": "f",
+   "meaning": "Pure; chosen.",
+   "sources": [
+    "[معجم مقاييس اللغة (٣/ ٢٩٢)](https://shamela.ws/book/21710/1360)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "صفية بنت عطية",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢١٥)](https://shamela.ws/book/9767/4128)"
+    },
+    {
+     "arabic_heading": "صفية بنت عمر",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢١٦)](https://shamela.ws/book/9767/4129)"
+    },
+    {
+     "arabic_heading": "صفية بنت عمرو",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢١٦)](https://shamela.ws/book/9767/4129)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Sumayya",
+    "Sumayyah",
+    "Sumaiya",
+    "Soumaya"
+   ],
+   "arabic": "سمية",
+   "gender": "f",
+   "meaning": "High, exalted.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "سمية بنت خباط",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٨٩)](https://shamela.ws/book/9767/4102)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Asma",
+    "Asmau",
+    "Asma'u",
+    "Asmaou"
+   ],
+   "arabic": "أسماء",
+   "gender": "f",
+   "meaning": "Of high standing.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "اسماء بنت ابي بكر الصديق",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١١)](https://shamela.ws/book/9767/3924)"
+    },
+    {
+     "arabic_heading": "اسماء بنت الحارث",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١١)](https://shamela.ws/book/9767/3924)"
+    },
+    {
+     "arabic_heading": "اسماء بنت سعيد",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١١)](https://shamela.ws/book/9767/3924)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Husna",
+    "Housna"
+   ],
+   "arabic": "حسنى",
+   "gender": "f",
+   "meaning": "The best, the most beautiful.",
+   "sources": [
+    "[لسان العرب (١٣/ ١١٤)](https://shamela.ws/book/1687/6675)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Naima",
+    "Naimah",
+    "Naimat",
+    "Naimatu"
+   ],
+   "arabic": "نعيمة",
+   "gender": "f",
+   "meaning": "Living in comfort and ease.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٤٤٦)](https://shamela.ws/book/21710/2496)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Rabia",
+    "Rabiah",
+    "Rabiat",
+    "Rabi'a"
+   ],
+   "arabic": "رابعة",
+   "gender": "f",
+   "meaning": "The fourth.",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ٤٧٩)](https://shamela.ws/book/21710/1039)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "رابعة بنت ثابت",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٣٠)](https://shamela.ws/book/9767/4043)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Salamatu",
+    "Salamat",
+    "Salama"
+   ],
+   "arabic": "سلامة",
+   "gender": "f",
+   "meaning": "Safety, well-being.",
+   "sources": [
+    "[القاموس المحيط (ص ١١٢٢)](https://shamela.ws/book/7283/1098)",
+    "[القاموس المحيط (ص ١١٢٣)](https://shamela.ws/book/7283/1099)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "سلامة بنت سعيد",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٨٢)](https://shamela.ws/book/9767/4095)"
+    },
+    {
+     "arabic_heading": "سلامة بنت مسعود",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٨٢)](https://shamela.ws/book/9767/4095)"
+    },
+    {
+     "arabic_heading": "سلامة بنت معقل",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٨٢)](https://shamela.ws/book/9767/4095)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ramla",
+    "Ramlah",
+    "Ramlat"
+   ],
+   "arabic": "رملة",
+   "gender": "f",
+   "meaning": "Sand.",
+   "sources": [
+    "[لسان العرب (١١/ ٢٩٤)](https://shamela.ws/book/1687/5474)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "رملة بنت الحارث",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٤٠)](https://shamela.ws/book/9767/4053)"
+    },
+    {
+     "arabic_heading": "رملة بنت الخطاب",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٤٠)](https://shamela.ws/book/9767/4053)"
+    },
+    {
+     "arabic_heading": "رملة بنت ابي سفيان",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٤٠)](https://shamela.ws/book/9767/4053)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Maimuna",
+    "Maymunah",
+    "Maimunat",
+    "Maimouna"
+   ],
+   "arabic": "ميمونة",
+   "gender": "f",
+   "meaning": "Blessed, fortunate.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "ميمونة بنت صبيح:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٢٧)](https://shamela.ws/book/9767/4240)"
+    },
+    {
+     "arabic_heading": "ميمونة بنت عبد الله:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٢٧)](https://shamela.ws/book/9767/4240)"
+    },
+    {
+     "arabic_heading": "ميمونة بنت ابي عسيب:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٢٧)](https://shamela.ws/book/9767/4240)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hajar",
+    "Hajara",
+    "Hadjara",
+    "Hagar",
+    "Hajaratu"
+   ],
+   "arabic": "هاجر",
+   "gender": "f",
+   "meaning": "The name of Hajar, mother of the Prophet Ismail.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Zahra",
+    "Zahrau",
+    "Zahara",
+    "Zahraa"
+   ],
+   "arabic": "زهراء",
+   "gender": "f",
+   "meaning": "Radiant, bright.",
+   "sources": [
+    "[لسان العرب (٤/ ٣٣١)](https://shamela.ws/book/1687/2291)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Mumina",
+    "Muminah",
+    "Muminat",
+    "Mouminatou"
+   ],
+   "arabic": "مؤمنة",
+   "gender": "f",
+   "meaning": "A believer.",
+   "sources": [
+    "[لسان العرب (١٣/ ٢١)](https://shamela.ws/book/1687/6584)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Muslima",
+    "Muslimah",
+    "Muslimat"
+   ],
+   "arabic": "مسلمة",
+   "gender": "f",
+   "meaning": "One who submits to Allah.",
+   "sources": [
+    "[القاموس المحيط (ص ١١٢٣)](https://shamela.ws/book/7283/1099)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Saliha",
+    "Salihah",
+    "Salihat"
+   ],
+   "arabic": "صالحة",
+   "gender": "f",
+   "meaning": "Righteous.",
+   "sources": [
+    "[لسان العرب (٢/ ٥١٦)](https://shamela.ws/book/1687/1320)",
+    "[معجم مقاييس اللغة (٣/ ٣٠٣)](https://shamela.ws/book/21710/1371)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Karima",
+    "Karimah",
+    "Karimat",
+    "Karimatou"
+   ],
+   "arabic": "كريمة",
+   "gender": "f",
+   "meaning": "Generous, noble.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "كريمة بنت كلثوم الحميرية",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٩٧)](https://shamela.ws/book/9767/4210)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Kulthum",
+    "Kaltume",
+    "Kaltumi",
+    "Kalsoum",
+    "Kaltoum"
+   ],
+   "arabic": "كلثوم",
+   "gender": "f",
+   "meaning": "Full-cheeked; the name of Umm Kulthum, daughter of the Prophet ﷺ.",
+   "sources": [
+    "[لسان العرب (١٢/ ٥٢٥)](https://shamela.ws/book/1687/6438)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hasna",
+    "Hasnaa",
+    "Hasana"
+   ],
+   "arabic": "حسناء",
+   "gender": "f",
+   "meaning": "Beautiful.",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ٥٧)](https://shamela.ws/book/21710/617)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Huda",
+    "Houda",
+    "Hudah"
+   ],
+   "arabic": "هدى",
+   "gender": "f",
+   "meaning": "Guidance.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Iman",
+    "Imaan",
+    "Eman"
+   ],
+   "arabic": "إيمان",
+   "gender": "f",
+   "meaning": "Faith.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Nur",
+    "Noor",
+    "Nour"
+   ],
+   "arabic": "نور",
+   "gender": "f",
+   "meaning": "Light.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٣٦٨)](https://shamela.ws/book/21710/2418)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Bushra",
+    "Bushrat",
+    "Boushra"
+   ],
+   "arabic": "بشرى",
+   "gender": "f",
+   "meaning": "Good news.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Fadila",
+    "Fadilah",
+    "Fadilat",
+    "Fadilatu",
+    "Fadeelah"
+   ],
+   "arabic": "فضيلة",
+   "gender": "f",
+   "meaning": "Virtue, excellence.",
+   "sources": [
+    "[لسان العرب (١١/ ٥٢٤)](https://shamela.ws/book/1687/5702)",
+    "[معجم مقاييس اللغة (٤/ ٥٠٨)](https://shamela.ws/book/21710/2048)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Kawthar",
+    "Kausar",
+    "Kaosara",
+    "Kaothar"
+   ],
+   "arabic": "كوثر",
+   "gender": "f",
+   "meaning": "Abundance; a river in Paradise.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ١٦٠)](https://shamela.ws/book/21710/2212)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Khairiyah",
+    "Khairat",
+    "Hairat",
+    "Khayriyya"
+   ],
+   "arabic": "خيرية",
+   "gender": "f",
+   "meaning": "Full of good.",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ٢٣٢)](https://shamela.ws/book/21710/792)",
+    "[لسان العرب (٤/ ٢٦٤)](https://shamela.ws/book/1687/2224)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Mardiya",
+    "Mardiyyah",
+    "Mardiyat",
+    "Mordiyat"
+   ],
+   "arabic": "مرضية",
+   "gender": "f",
+   "meaning": "One who is pleasing (to Allah).",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Munira",
+    "Munirah",
+    "Munirat",
+    "Mounira"
+   ],
+   "arabic": "منيرة",
+   "gender": "f",
+   "meaning": "Radiant.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٣٦٨)](https://shamela.ws/book/21710/2418)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Radiya",
+    "Radiyah",
+    "Rodiyat",
+    "Radhia"
+   ],
+   "arabic": "راضية",
+   "gender": "f",
+   "meaning": "Content, well pleased.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Shakira",
+    "Shakirah",
+    "Shakirat"
+   ],
+   "arabic": "شاكرة",
+   "gender": "f",
+   "meaning": "Thankful.",
+   "sources": [
+    "[لسان العرب (٤/ ٤٢٧)](https://shamela.ws/book/1687/2387)",
+    "[معجم مقاييس اللغة (٣/ ٢٠٧)](https://shamela.ws/book/21710/1275)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Suad",
+    "Suaad",
+    "Souad"
+   ],
+   "arabic": "سعاد",
+   "gender": "f",
+   "meaning": "Happiness.",
+   "sources": [
+    "[القاموس المحيط (ص ٢٨٩)](https://shamela.ws/book/7283/265)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Farida",
+    "Faridah",
+    "Faridat"
+   ],
+   "arabic": "فريدة",
+   "gender": "f",
+   "meaning": "Unique, matchless.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Najat",
+    "Najah",
+    "Nadjat"
+   ],
+   "arabic": "نجاة",
+   "gender": "f",
+   "meaning": "Rescue, safety.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٣٩٧)](https://shamela.ws/book/21710/2447)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Asiya",
+    "Asiyah",
+    "Asia",
+    "Assia"
+   ],
+   "arabic": "آسية",
+   "gender": "f",
+   "meaning": "The name of Asiya, the believing wife of Pharaoh.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "اسية بنت الحارث السعدية",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣)](https://shamela.ws/book/9767/3916)"
+    },
+    {
+     "arabic_heading": "اسية بنت الفرج الجرهمية",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣)](https://shamela.ws/book/9767/3916)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Lubna",
+    "Loubna"
+   ],
+   "arabic": "لبنى",
+   "gender": "f",
+   "meaning": "A tree with sweet sap.",
+   "sources": [
+    "[لسان العرب (١٣/ ٣٧٧)](https://shamela.ws/book/1687/6938)",
+    "[معجم مقاييس اللغة (٥/ ٢٣١)](https://shamela.ws/book/21710/2282)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hind",
+    "Hindatu",
+    "Hinda"
+   ],
+   "arabic": "هند",
+   "gender": "f",
+   "meaning": "A herd of camels (about a hundred).",
+   "sources": [
+    "[القاموس المحيط (ص ٣٢٩)](https://shamela.ws/book/7283/305)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "هند بنت عقبة",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٤٨)](https://shamela.ws/book/9767/4261)"
+    },
+    {
+     "arabic_heading": "هند بنت عمرو",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٤٨)](https://shamela.ws/book/9767/4261)"
+    },
+    {
+     "arabic_heading": "هند بنت محمود بن سلمة",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٤٨)](https://shamela.ws/book/9767/4261)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hanan",
+    "Hanaan"
+   ],
+   "arabic": "حنان",
+   "gender": "f",
+   "meaning": "Tenderness, compassion.",
+   "sources": [
+    "[لسان العرب (١٣/ ١٢٨)](https://shamela.ws/book/1687/6689)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Afaf",
+    "Afafu"
+   ],
+   "arabic": "عفاف",
+   "gender": "f",
+   "meaning": "Chastity, modesty.",
+   "sources": [
+    "[لسان العرب (٩/ ٢٥٣)](https://shamela.ws/book/1687/4560)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Rayhana",
+    "Raihana",
+    "Raihanat",
+    "Reyhana"
+   ],
+   "arabic": "ريحانة",
+   "gender": "f",
+   "meaning": "Sweet basil; a fragrant plant.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "ريحانة بنت شمعون",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٤٦)](https://shamela.ws/book/9767/4059)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Warda",
+    "Wardah"
+   ],
+   "arabic": "وردة",
+   "gender": "f",
+   "meaning": "A rose.",
+   "sources": [
+    "[لسان العرب (٣/ ٤٥٦)](https://shamela.ws/book/1687/1898)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Zakiya",
+    "Zakiyyah",
+    "Zakiyat",
+    "Zakia"
+   ],
+   "arabic": "زكية",
+   "gender": "f",
+   "meaning": "Pure.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ihsan",
+    "Ihsane"
+   ],
+   "arabic": "إحسان",
+   "gender": "f",
+   "meaning": "Excellence; doing good.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Ilham",
+    "Ilhame"
+   ],
+   "arabic": "إلهام",
+   "gender": "f",
+   "meaning": "Inspiration.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Laila",
+    "Layla",
+    "Leila",
+    "Lailah"
+   ],
+   "arabic": "ليلى",
+   "gender": "f",
+   "meaning": "Night.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "ليلى بنت ربعي بن عامر",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٠٥)](https://shamela.ws/book/9767/4218)"
+    },
+    {
+     "arabic_heading": "ليلى بنت رئاب",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٠٥)](https://shamela.ws/book/9767/4218)"
+    },
+    {
+     "arabic_heading": "ليلى بنت ابي سفيان",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٠٥)](https://shamela.ws/book/9767/4218)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Nadia",
+    "Nadiya",
+    "Nadiyah"
+   ],
+   "arabic": "نادية",
+   "gender": "f",
+   "meaning": "Dewy; generous.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Qamar",
+    "Kamar"
+   ],
+   "arabic": "قمر",
+   "gender": "f",
+   "meaning": "Moon.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٢٥)](https://shamela.ws/book/21710/2078)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Sabira",
+    "Sabirah",
+    "Sabirat"
+   ],
+   "arabic": "صابرة",
+   "gender": "f",
+   "meaning": "Patient.",
+   "sources": [
+    "[لسان العرب (٤/ ٤٣٧)](https://shamela.ws/book/1687/2397)",
+    "[معجم مقاييس اللغة (٣/ ٣٢٩)](https://shamela.ws/book/21710/1397)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Samira",
+    "Samirah",
+    "Samirat"
+   ],
+   "arabic": "سميرة",
+   "gender": "f",
+   "meaning": "A companion in evening conversation.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Shifa",
+    "Shifau",
+    "Shifaa",
+    "Chifa"
+   ],
+   "arabic": "شفاء",
+   "gender": "f",
+   "meaning": "Healing.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Zubaida",
+    "Zubaidah",
+    "Zubaidat",
+    "Zoubeida"
+   ],
+   "arabic": "زبيدة",
+   "gender": "f",
+   "meaning": "Choice cream; the best part.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hafiza",
+    "Hafizah",
+    "Hafizat"
+   ],
+   "arabic": "حافظة",
+   "gender": "f",
+   "meaning": "One who preserves and memorises.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Nusaybah",
+    "Nusaiba",
+    "Nusaibat"
+   ],
+   "arabic": "نسيبة",
+   "gender": "f",
+   "meaning": "Of noble lineage.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "نسيبة بنت رافع",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٣٣)](https://shamela.ws/book/9767/4246)"
+    },
+    {
+     "arabic_heading": "نسيبة بنت ابي طلحة:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٣٣٣)](https://shamela.ws/book/9767/4246)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Salma",
+    "Salmah",
+    "Salmat"
+   ],
+   "arabic": "سلمى",
+   "gender": "f",
+   "meaning": "Safe, at peace.",
+   "sources": [
+    "[القاموس المحيط (ص ١١٢٢)](https://shamela.ws/book/7283/1098)",
+    "[القاموس المحيط (ص ١١٢٣)](https://shamela.ws/book/7283/1099)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "سلمى بنت قيس",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٨٥)](https://shamela.ws/book/9767/4098)"
+    },
+    {
+     "arabic_heading": "سلمى بنت مالك بن حذيفة",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٨٦)](https://shamela.ws/book/9767/4099)"
+    },
+    {
+     "arabic_heading": "سلمى بنت محرز",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١٨٦)](https://shamela.ws/book/9767/4099)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Atika",
+    "Atikah",
+    "Atikat"
+   ],
+   "arabic": "عاتكة",
+   "gender": "f",
+   "meaning": "Pure, noble.",
+   "sources": [
+    "[معجم مقاييس اللغة (٤/ ٢٢٢)](https://shamela.ws/book/21710/1763)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "عاتكة بنت عوف:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٣٠)](https://shamela.ws/book/9767/4143)"
+    },
+    {
+     "arabic_heading": "عاتكة بنت نعيم الانصارية",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٣٠)](https://shamela.ws/book/9767/4143)"
+    },
+    {
+     "arabic_heading": "عاتكة بنت الوليد بن المغيرة المخزومية:",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٢٣٠)](https://shamela.ws/book/9767/4143)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Hikma",
+    "Hikmah",
+    "Hikmat"
+   ],
+   "arabic": "حكمة",
+   "gender": "f",
+   "meaning": "Wisdom.",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ٩١)](https://shamela.ws/book/21710/651)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Nimat",
+    "Ni'mah",
+    "Neemat",
+    "Nimah"
+   ],
+   "arabic": "نعمة",
+   "gender": "f",
+   "meaning": "Blessing, favour.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٤٤٦)](https://shamela.ws/book/21710/2496)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Rawda",
+    "Rawdah",
+    "Rauda",
+    "Raoudha"
+   ],
+   "arabic": "روضة",
+   "gender": "f",
+   "meaning": "A garden.",
+   "sources": [
+    "[لسان العرب (٧/ ١٦٢)](https://shamela.ws/book/1687/3545)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Sara",
+    "Sarah",
+    "Saratu",
+    "Sarratu"
+   ],
+   "arabic": "سارة",
+   "gender": "f",
+   "meaning": "The name of Sarah, wife of the Prophet Ibrahim.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Not an Arabic word (a prophet's or Quranic name): the meaning states whose name it is. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Juwayriyah",
+    "Juwairiya",
+    "Juwairiyat"
+   ],
+   "arabic": "جويرية",
+   "gender": "f",
+   "meaning": "Young girl.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "جويرية بنت الحارث",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٧٦)](https://shamela.ws/book/9767/3989)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Shafaatu",
+    "Shafa'at",
+    "Shafaat"
+   ],
+   "arabic": "شفاعة",
+   "gender": "f",
+   "meaning": "Intercession.",
+   "sources": [
+    "[معجم مقاييس اللغة (٣/ ٢٠١)](https://shamela.ws/book/21710/1269)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Nabila",
+    "Nabilah",
+    "Nabilat"
+   ],
+   "arabic": "نبيلة",
+   "gender": "f",
+   "meaning": "Noble.",
+   "sources": [
+    "[لسان العرب (١١/ ٦٤٠)](https://shamela.ws/book/1687/5818)",
+    "[معجم مقاييس اللغة (٥/ ٣٨٣)](https://shamela.ws/book/21710/2433)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Salima",
+    "Salimah",
+    "Salimat"
+   ],
+   "arabic": "سليمة",
+   "gender": "f",
+   "meaning": "Safe and sound.",
+   "sources": [
+    "[القاموس المحيط (ص ١١٢٢)](https://shamela.ws/book/7283/1098)",
+    "[القاموس المحيط (ص ١١٢٣)](https://shamela.ws/book/7283/1099)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Mabruka",
+    "Mabrouka",
+    "Mabrukat"
+   ],
+   "arabic": "مبروكة",
+   "gender": "f",
+   "meaning": "Blessed.",
+   "sources": [
+    "[معجم مقاييس اللغة (١/ ٢٢٧)](https://shamela.ws/book/21710/271)",
+    "[لسان العرب (١٠/ ٣٩٧)](https://shamela.ws/book/1687/5066)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Sadiya",
+    "Saadiya",
+    "Sa'diyya",
+    "Sadiyat"
+   ],
+   "arabic": "سعدية",
+   "gender": "f",
+   "meaning": "Fortunate.",
+   "sources": [
+    "[القاموس المحيط (ص ٢٦٦)](https://shamela.ws/book/7283/242)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Sharifa",
+    "Sharifah",
+    "Sharifat",
+    "Cherifa"
+   ],
+   "arabic": "شريفة",
+   "gender": "f",
+   "meaning": "Noble.",
+   "sources": [
+    "[معجم مقاييس اللغة (٣/ ٢٦٣)](https://shamela.ws/book/21710/1331)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Afiya",
+    "Afiyah",
+    "Afiyat",
+    "Aafiya"
+   ],
+   "arabic": "عافية",
+   "gender": "f",
+   "meaning": "Well-being, good health.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Bashira",
+    "Bashirat",
+    "Bachira"
+   ],
+   "arabic": "بشيرة",
+   "gender": "f",
+   "meaning": "Bearer of good news.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "بشيرة بنت ثابت",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٥٢)](https://shamela.ws/book/9767/3965)"
+    },
+    {
+     "arabic_heading": "بشيرة بنت النعمان",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ٥٢)](https://shamela.ws/book/9767/3965)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Shukurat",
+    "Shukura",
+    "Shukrat"
+   ],
+   "arabic": "شكر",
+   "gender": "f",
+   "meaning": "Thankfulness.",
+   "sources": [
+    "[معجم مقاييس اللغة (٣/ ٢٠٧)](https://shamela.ws/book/21710/1275)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Mansura",
+    "Mansurah",
+    "Monsurat",
+    "Mansourata"
+   ],
+   "arabic": "منصورة",
+   "gender": "f",
+   "meaning": "Helped to victory.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٤٣٥)](https://shamela.ws/book/21710/2485)",
+    "[القاموس المحيط (ص ٤٨٣)](https://shamela.ws/book/7283/459)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Qudrah",
+    "Kudirat",
+    "Kudrat"
+   ],
+   "arabic": "قدرة",
+   "gender": "f",
+   "meaning": "Power, ability.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Khawla",
+    "Khaula",
+    "Hawla",
+    "Khawlah"
+   ],
+   "arabic": "خولة",
+   "gender": "f",
+   "meaning": "A young gazelle.",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ٢٣٠)](https://shamela.ws/book/21710/790)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [
+    {
+     "arabic_heading": "خولة بنت حكيم الانصارية",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١١٧)](https://shamela.ws/book/9767/4030)"
+    },
+    {
+     "arabic_heading": "خولة بنت خولي",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١١٨)](https://shamela.ws/book/9767/4031)"
+    },
+    {
+     "arabic_heading": "خولة بنت دليج",
+     "source": "[الإصابة في تمييز الصحابة (٨/ ١١٨)](https://shamela.ws/book/9767/4031)"
+    }
+   ],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Confirm each bearer candidate in al-Isabah and write their English name and note. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Reem",
+    "Rim",
+    "Rima"
+   ],
+   "arabic": "ريم",
+   "gender": "f",
+   "meaning": "A white gazelle.",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ٤٦٩)](https://shamela.ws/book/21710/1029)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Muna",
+    "Mouna",
+    "Mona"
+   ],
+   "arabic": "منى",
+   "gender": "f",
+   "meaning": "Hopes, wishes.",
+   "sources": [
+    "[معجم مقاييس اللغة (٥/ ٢٧٦)](https://shamela.ws/book/21710/2326)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Duaa",
+    "Dua",
+    "Doua"
+   ],
+   "arabic": "دعاء",
+   "gender": "f",
+   "meaning": "Supplication, prayer.",
+   "sources": [
+    "[معجم مقاييس اللغة (٢/ ٢٧٩)](https://shamela.ws/book/21710/839)"
+   ],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Taqwa",
+    "Taqwah"
+   ],
+   "arabic": "تقوى",
+   "gender": "f",
+   "meaning": "Mindfulness of Allah.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  },
+  {
+   "spellings": [
+    "Isra",
+    "Israa",
+    "Esraa"
+   ],
+   "arabic": "إسراء",
+   "gender": "f",
+   "meaning": "The Night Journey.",
+   "sources": [],
+   "bearers": [],
+   "bearer_candidates": [],
+   "review_note": "Draft researched via Shamela MCP on 19 Nov 2026. No lexicon entry for the root was found automatically: find it by hand. Reviewed by the owner on 19 Nov 2026; to be revisited during testing.",
+   "checked_by": "owner review, 19 Nov 2026"
+  }
+ ]
+}

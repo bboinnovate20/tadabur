@@ -1,0 +1,27 @@
+-- Mirrors catalog/catalog/tafsir_schema.sql. Opened read-only.
+
+CREATE TABLE source (
+    source_id      TEXT NOT NULL PRIMARY KEY,
+    provider       TEXT NOT NULL,
+    edition        TEXT NOT NULL,
+    sha256         TEXT NOT NULL,
+    retrieval_url  TEXT NOT NULL,
+    retrieved_at   TEXT NOT NULL,
+    licence        TEXT NOT NULL,
+    licence_url    TEXT NOT NULL,
+    permitted_uses TEXT NOT NULL,
+    attribution    TEXT NOT NULL
+);
+
+CREATE TABLE tafsir (
+    tafsir_id      TEXT NOT NULL,
+    start_ayah_id  INTEGER NOT NULL,
+    end_ayah_id    INTEGER NOT NULL,
+    text_html      TEXT NOT NULL,
+    source_id      TEXT NOT NULL,
+    PRIMARY KEY (tafsir_id, start_ayah_id)
+) WITHOUT ROWID;
+
+passageFor(:tafsir AS TEXT, :ayah AS INTEGER):
+  SELECT * FROM tafsir
+  WHERE tafsir_id = :tafsir AND start_ayah_id <= :ayah AND end_ayah_id >= :ayah;

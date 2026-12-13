@@ -1,0 +1,30 @@
+name: dk_mushaf
+description: "Justified, tajweed-coloured Madinah mushaf pages: DigitalKhatt's HarfBuzz fork through Dart FFI, compiled with build hooks."
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  code_assets: ^2.0.0
+  ffi: ^2.1.4
+  hooks: ^2.2.0
+  logging: ^1.3.0
+  native_toolchain_c: ^0.19.4
+
+dev_dependencies:
+  ffigen: ^20.1.1
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  assets:
+    - assets/fonts/digitalkhatt.otf
+    - assets/fonts/digitalkhatt-NOTICE.txt
+    - third_party/harfbuzz/COPYING
+    - assets/fixtures/page293.json

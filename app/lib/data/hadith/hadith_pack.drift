@@ -1,0 +1,190 @@
+-- Mirrors catalog/catalog/hadith_schema.sql. Opened read-only.
+
+CREATE TABLE book (
+    book_id       TEXT NOT NULL PRIMARY KEY,
+    ord           INTEGER NOT NULL,
+    name_en       TEXT NOT NULL,
+    name_ar       TEXT NOT NULL,
+    author_en     TEXT NOT NULL,
+    author_ar     TEXT NOT NULL,
+    hadith_count  INTEGER NOT NULL,
+    source_id     TEXT NOT NULL
+) WITHOUT ROWID;
+
+CREATE TABLE chapter (
+    book_id       TEXT NOT NULL,
+    chapter_id    INTEGER NOT NULL,
+    name_en       TEXT NOT NULL,
+    name_ar       TEXT NOT NULL,
+    first_n       INTEGER NOT NULL,
+    last_n        INTEGER NOT NULL,
+    hadith_count  INTEGER NOT NULL,
+    PRIMARY KEY (book_id, chapter_id)
+) WITHOUT ROWID;
+
+CREATE TABLE hadith (
+    hadith_id     INTEGER NOT NULL PRIMARY KEY,
+    book_id       TEXT NOT NULL,
+    chapter_id    INTEGER NOT NULL,
+    n             INTEGER NOT NULL,
+    in_chapter    INTEGER NOT NULL,
+    arabic        TEXT NOT NULL,
+    narrator_en   TEXT NOT NULL,
+    text_en       TEXT NOT NULL,
+    number        TEXT NOT NULL,
+    grade_en      TEXT NOT NULL
+);
+
+CREATE TABLE dua_label (
+    label_id      TEXT NOT NULL PRIMARY KEY,
+    kind          TEXT NOT NULL,
+    en            TEXT NOT NULL,
+    ar            TEXT NOT NULL,
+    ord           INTEGER NOT NULL
+) WITHOUT ROWID;
+
+CREATE TABLE dua (
+    dua_id        TEXT NOT NULL PRIMARY KEY,
+    kind          TEXT NOT NULL,
+    arabic        TEXT NOT NULL,
+    confidence    TEXT NOT NULL,
+    ord           INTEGER NOT NULL
+) WITHOUT ROWID;
+
+CREATE TABLE dua_source (
+    dua_id        TEXT NOT NULL,
+    ord           INTEGER NOT NULL,
+    hadith_id     INTEGER NOT NULL,
+    span_start    INTEGER NOT NULL,
+    span_end      INTEGER NOT NULL,
+    variant       INTEGER NOT NULL,
+    PRIMARY KEY (dua_id, ord)
+) WITHOUT ROWID;
+
+CREATE TABLE dua_has (
+    dua_id        TEXT NOT NULL,
+    label_id      TEXT NOT NULL,
+    PRIMARY KEY (dua_id, label_id)
+) WITHOUT ROWID;
+
+books: SELECT * FROM book ORDER BY ord;
+
+bookById(:book AS TEXT): SELECT * FROM book WHERE book_id = :book;
+
+chaptersOf(:book AS TEXT):
+  SELECT * FROM chapter WHERE book_id = :book ORDER BY first_n;
+
+hadithOfChapter(:book AS TEXT, :chapter AS INTEGER):
+  SELECT * FROM hadith WHERE book_id = :book AND chapter_id = :chapter ORDER BY n;
+
+hadithById(:id AS INTEGER): SELECT * FROM hadith WHERE hadith_id = :id;
+
+hadithInBook(:book AS TEXT, :n AS INTEGER):
+  SELECT * FROM hadith WHERE book_id = :book AND n = :n LIMIT 1;
+
+labels(:kind AS TEXT):
+  SELECT l.*, (SELECT COUNT(*) FROM dua_has x WHERE x.label_id = l.label_id) AS dua_count
+  FROM dua_label l WHERE l.kind = :kind ORDER BY l.ord;
+
+duaBooks:
+  SELECT b.book_id, b.name_en, b.name_ar, COUNT(DISTINCT s.dua_id) AS dua_count
+  FROM dua_source s
+  JOIN hadith h ON h.hadith_id = s.hadith_id
+  JOIN book b ON b.book_id = h.book_id
+  GROUP BY b.book_id ORDER BY b.ord;
+
+duasOfBook(:book AS TEXT):
+  SELECT d.* FROM dua d
+  WHERE EXISTS (
+    SELECT 1 FROM dua_source s JOIN hadith h ON h.hadith_id = s.hadith_id
+    WHERE s.dua_id = d.dua_id AND h.book_id = :book)
+  ORDER BY d.ord;
+
+duasWithLabel(:label AS TEXT):
+  SELECT d.* FROM dua d JOIN dua_has x ON x.dua_id = d.dua_id
+  WHERE x.label_id = :label ORDER BY d.ord;
+
+duaById(:dua AS TEXT): SELECT * FROM dua WHERE dua_id = :dua;
+
+duaSources(:dua AS TEXT):
+  SELECT s.ord, s.variant, h.hadith_id, h.book_id, h.chapter_id, h.n, h.in_chapter,
+         h.narrator_en, h.text_en, h.number, h.grade_en, b.name_en AS book_en, b.name_ar AS book_ar
+  FROM dua_source s
+  JOIN hadith h ON h.hadith_id = s.hadith_id
+  JOIN book b ON b.book_id = h.book_id
+  WHERE s.dua_id = :dua ORDER BY s.ord;
+
+duaLabels(:dua AS TEXT):
+  SELECT l.* FROM dua_has x JOIN dua_label l ON l.label_id = x.label_id
+  WHERE x.dua_id = :dua ORDER BY l.ord;
+
+-- Daily duas: Hisn al-Muslim from sunnah.com, by occasion. A Quran passage in
+-- one is a range of the Quran pack's mushaf words (qcf-v1), never Hisn's copy.
+CREATE TABLE daily_occasion (
+    occasion_id   INTEGER NOT NULL PRIMARY KEY,
+    ord           INTEGER NOT NULL,
+    name_en       TEXT NOT NULL,
+    name_ar       TEXT NOT NULL,
+    dua_count     INTEGER NOT NULL
+);
+
+CREATE TABLE daily_dua (
+    n             TEXT NOT NULL PRIMARY KEY,
+    ord           INTEGER NOT NULL,
+    occasion_id   INTEGER NOT NULL,
+    intro_en      TEXT NOT NULL,
+    translit      TEXT NOT NULL,
+    translation   TEXT NOT NULL,
+    reference     TEXT NOT NULL,
+    source_id     TEXT NOT NULL
+) WITHOUT ROWID;
+
+CREATE TABLE daily_part (
+    n             TEXT NOT NULL,
+    ord           INTEGER NOT NULL,
+    text          TEXT,
+    ayah_from     INTEGER,
+    pos_from      INTEGER,
+    ayah_to       INTEGER,
+    pos_to        INTEGER,
+    PRIMARY KEY (n, ord)
+) WITHOUT ROWID;
+
+CREATE TABLE dua_daily (
+    dua_id        TEXT NOT NULL PRIMARY KEY,
+    n             TEXT NOT NULL
+) WITHOUT ROWID;
+
+dailyOccasions: SELECT * FROM daily_occasion ORDER BY ord;
+
+dailyOfOccasion(:occasion AS INTEGER):
+  SELECT * FROM daily_dua WHERE occasion_id = :occasion ORDER BY ord;
+
+dailyDuaById(:n AS TEXT): SELECT * FROM daily_dua WHERE n = :n;
+
+dailyParts(:n AS TEXT): SELECT * FROM daily_part WHERE n = :n ORDER BY ord;
+
+-- Hadith duas that are in Hisn al-Muslim, with Hisn's translation.
+dailyLinks:
+  SELECT x.dua_id, d.n, d.translit, d.translation, d.reference
+  FROM dua_daily x JOIN daily_dua d ON d.n = x.n;
+
+-- For picking a dua (dua cards): every hadith dua with Hisn's translation when
+-- it has one, and every daily dua with its occasion and own Arabic.
+duaPickList:
+  SELECT d.dua_id, d.arabic, dd.translation AS translation
+  FROM dua d
+  LEFT JOIN dua_daily x ON x.dua_id = d.dua_id
+  LEFT JOIN daily_dua dd ON dd.n = x.n
+  ORDER BY d.ord;
+
+dailyPickList:
+  SELECT d.n, d.translation, o.name_en AS occasion,
+         (SELECT group_concat(p.text, ' ') FROM daily_part p
+          WHERE p.n = d.n AND p.text IS NOT NULL) AS own
+  FROM daily_dua d JOIN daily_occasion o ON o.occasion_id = d.occasion_id
+  ORDER BY d.ord;
+
+dailyOccasionOf(:n AS TEXT):
+  SELECT o.* FROM daily_occasion o JOIN daily_dua d ON d.occasion_id = o.occasion_id
+  WHERE d.n = :n;

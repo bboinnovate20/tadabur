@@ -1,0 +1,9 @@
+Surah name font v2 (surah-name-v2) and Surah header font (QCF_SurahHeader_COLOR)
+
+Downloaded from the Quranic Universal Library (QUL) by Tarteel:
+https://qul.tarteel.ai/resources/font/surah-name-font-v2
+https://qul.tarteel.ai/resources/font/surah-header-font
+
+The header font is part of the King Fahd Glorious Quran Printing Complex (KFGQPC) QCF set.
+Shipped unmodified. Use in this app cleared by the app owner, 7 December 2026, under
+QUL's per-resource terms.
