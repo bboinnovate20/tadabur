@@ -70,6 +70,10 @@ enum _Phase { ready, recording, stopped, working }
 class _ScanScreenState extends ConsumerState<ScanView> {
   final _recorder = AudioRecorder();
   var _phase = _Phase.ready;
+
+  /// From the tap until the microphone runs (a few seconds the first time):
+  /// another tap must not open a second take over this one.
+  var _starting = false;
   var _seconds = 0;
   var _micOff = false;
   var _levels = const <double>[];
@@ -104,6 +108,16 @@ class _ScanScreenState extends ConsumerState<ScanView> {
   }
 
   Future<void> _record() async {
+    if (_starting || _phase != _Phase.ready) return;
+    _starting = true;
+    try {
+      await _startRecording();
+    } finally {
+      _starting = false;
+    }
+  }
+
+  Future<void> _startRecording() async {
     if (!await _recorder.hasPermission()) {
       if (mounted) setState(() => _micOff = true);
       return;

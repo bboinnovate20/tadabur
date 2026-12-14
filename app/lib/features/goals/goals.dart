@@ -104,9 +104,12 @@ final goalsProvider = StreamProvider<Map<String, UserGoal>>((ref) async* {
   final db = ref.watch(userDbProvider);
   final prefs = ref.read(sharedPreferencesProvider);
   const seeded = 'goals.seeded';
+  // Watched: the reminder planner reads this during onboarding already, and
+  // the answers are only final when onboarding ends.
+  final completed = ref.watch(onboardingProvider.select((a) => a.completed));
   if (prefs.getBool(seeded) != true) {
     final a = ref.read(onboardingProvider);
-    if (a.completed) {
+    if (completed) {
       final today = dayKey(dayOf(ref.read(clockProvider)()));
       if (a.goals.contains(Goal.readQuran)) {
         await saveGoal(

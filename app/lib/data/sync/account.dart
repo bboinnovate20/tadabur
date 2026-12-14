@@ -125,9 +125,6 @@ class AccountNotifier extends Notifier<Account> {
   static const firstKey = 'sync.firstDone';
   static const deviceKey = 'sync.device';
 
-  /// Whether the sign-in sheet was offered after onboarding.
-  static const offeredKey = 'sync.offered';
-
   Timer? _soon;
   var _running = false;
   var _again = false;

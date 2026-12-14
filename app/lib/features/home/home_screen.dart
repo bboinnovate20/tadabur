@@ -61,10 +61,6 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     _tick = Timer.periodic(const Duration(seconds: 20), (_) {
       if (mounted) setState(() {});
     });
-    // Just after onboarding: offer to sign in, once.
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) offerSignInOnce(context, ref);
-    });
   }
 
   @override

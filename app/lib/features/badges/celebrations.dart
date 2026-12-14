@@ -33,11 +33,14 @@ class Celebrations extends ConsumerStatefulWidget {
 
 class _CelebrationsState extends ConsumerState<Celebrations> {
   var _busy = false;
-  var _nudged = false;
+
+  /// Home opens one thing by itself each time the app is opened.
+  var _opened = false;
   var _askedFinish = false;
 
   /// A new day may have begun while the app was in the background.
   late final _life = AppLifecycleListener(
+    onRestart: () => _opened = false,
     onResume: () {
       if (mounted) setState(() {});
     },
@@ -80,12 +83,16 @@ class _CelebrationsState extends ConsumerState<Celebrations> {
 
   Future<void> _check(Set<String> done, Set<BadgeId> earnable) async {
     if (!mounted || _busy) return;
-    // The day's dua first; what else there is comes after Bismillah.
-    _busy = true;
-    final dua = await showDuaOfDayOnce(context, ref);
-    // One question at a time: not right after the dua.
-    if (!dua && mounted) await offerFullScreenOnce(context, ref);
-    _busy = false;
+    // Only the first of these that is due; the others wait for the next time
+    // the app is opened. Signed out: the first time on Home, then weekly.
+    if (!_opened) {
+      _busy = true;
+      var opened = await offerSyncOnce(context, ref, SyncNudge.week);
+      if (!opened && mounted) opened = await showDuaOfDayOnce(context, ref);
+      if (!opened && mounted) opened = await offerFullScreenOnce(context, ref);
+      _opened = opened;
+      _busy = false;
+    }
     if (!mounted) return;
     final badges = ref.read(badgesProvider.notifier);
     final prefs = ref.read(sharedPreferencesProvider);
@@ -141,12 +148,6 @@ class _CelebrationsState extends ConsumerState<Celebrations> {
       _askedFinish = true;
       _busy = true;
       await showQuranFinishedSheet(context, ref);
-      _busy = false;
-    } else if (celebrate == null && mounted && !_nudged) {
-      // Signed out: a reminder at most once a week.
-      _nudged = true;
-      _busy = true;
-      await offerSyncOnce(context, ref, SyncNudge.week);
       _busy = false;
     }
   }

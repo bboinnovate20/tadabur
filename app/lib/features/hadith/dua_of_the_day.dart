@@ -122,7 +122,7 @@ class DuaOfDayCard extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         spacing: 16,
                         children: [
-                          DailyArabic(n: dua.n, fontSize: 28),
+                          DailyArabic(n: dua.n, fontSize: 24),
                           if (dua.translit.isNotEmpty)
                             Text(
                               dua.translit,

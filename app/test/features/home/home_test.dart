@@ -5,9 +5,11 @@ import 'package:drift/drift.dart' show DatabaseConnection, Value;
 import 'package:drift/native.dart';
 import 'package:flutter/widgets.dart' show ListView, Scrollable, Text;
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart' show BackButton, Offset, ValueKey;
+import 'package:material_ui/material_ui.dart'
+    show AppLifecycleState, BackButton, Offset, ValueKey;
 import 'package:tadabr/app/theme_providers.dart';
 import 'package:tadabr/components/tadabr_button.dart';
+import 'package:tadabr/data/hadith/dua_text.dart';
 import 'package:tadabr/data/hadith/hadith_pack_db.dart';
 import 'package:tadabr/data/hadith/hadith_providers.dart';
 import 'package:tadabr/data/packs/pack_providers.dart';
@@ -22,6 +24,8 @@ import 'package:tadabr/features/goals/goals.dart'
 import 'package:tadabr/features/goals/notifications.dart'
     show reminderNotificationsProvider;
 import 'package:tadabr/features/goals/reminders.dart';
+import 'package:tadabr/features/hadith/dua_of_the_day.dart'
+    show duaOfDayOpensProvider;
 import 'package:tadabr/features/home/home_state.dart';
 import 'package:tadabr/features/onboarding/onboarding_state.dart';
 
@@ -285,7 +289,7 @@ void main() {
         find.textContaining('Praise is to Allah Who gives us life'),
       );
       await tester.pumpAndSettle();
-      expect(find.text(first.translation), findsOneWidget);
+      expect(find.text(flowDua(first.translation)), findsOneWidget);
       expect(find.text(first.reference), findsOneWidget);
       expect(tester.takeException(), isNull);
     },
@@ -489,6 +493,60 @@ void main() {
     await tester.tap(find.text('Continue with Google'));
     await _settle(tester);
     expect(find.text('Sign-in comes in an update.'), findsOneWidget);
+  });
+
+  testWidgets('one thing opens by itself each time: sign-in, then the dua', (
+    tester,
+  ) async {
+    final db = HadithPackDb(
+      NativeDatabase(File('test/fixtures/packs/hadith-sunnah-v1.sqlite')),
+    );
+    addTearDown(db.close);
+    await pumpApp(
+      tester,
+      answers: _done,
+      overrides: [
+        clockProvider.overrideWithValue(() => _now),
+        syncNudgesProvider.overrideWithValue(true),
+        duaOfDayOpensProvider.overrideWithValue(true),
+        hadithDbProvider.overrideWithValue(db),
+        dailyDuaProvider.overrideWith(
+          (ref, n) async => DailyDuaData(
+            n: n,
+            ord: 1,
+            occasionId: 27,
+            introEn: '',
+            translit: '',
+            translation: 'translation',
+            reference: '',
+            sourceId: '',
+          ),
+        ),
+      ],
+    );
+    // The first time: only this one, with nothing under or over it.
+    expect(find.text('Saved on this phone only'), findsOneWidget);
+    expect(find.text('Keep your goals and bookmarks'), findsNothing);
+    expect(find.text('Dua of the day'), findsNothing);
+    await tester.tap(find.byTooltip('Close'));
+    await _settle(tester);
+    await tester.pump(const Duration(seconds: 45));
+    await _settle(tester);
+    expect(find.text('Dua of the day'), findsNothing);
+    // The app left and opened again: the dua, and only it.
+    for (final s in [
+      AppLifecycleState.inactive,
+      AppLifecycleState.hidden,
+      AppLifecycleState.paused,
+      AppLifecycleState.hidden,
+      AppLifecycleState.inactive,
+      AppLifecycleState.resumed,
+    ]) {
+      tester.binding.handleAppLifecycleStateChanged(s);
+    }
+    await _settle(tester);
+    expect(find.text('Dua of the day'), findsOneWidget);
+    expect(find.text('Saved on this phone only'), findsNothing);
   });
 
   testWidgets('the Quran goal read to the end: Khatm, then start again', (

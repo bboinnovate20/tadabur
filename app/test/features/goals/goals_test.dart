@@ -9,6 +9,7 @@ import 'package:tadabr/data/user/user_db.dart'
     show UserGoalsCompanion;
 import 'package:tadabr/data/user/user_providers.dart';
 import 'package:tadabr/features/goals/goals.dart';
+import 'package:tadabr/features/goals/reminders.dart';
 import 'package:tadabr/features/home/home_state.dart';
 import 'package:tadabr/features/onboarding/onboarding_state.dart';
 
@@ -67,6 +68,28 @@ void main() {
     t.hide();
     await settle();
   }
+
+  test('goals and reminders picked in onboarding are there when it ends, '
+      'without a restart', () async {
+    final c = await make(
+      const OnboardingAnswers(
+        goals: {Goal.readQuran, Goal.hadith, Goal.memorise},
+        reminderPrayers: {Prayer.fajr},
+        remindersWanted: true,
+      ),
+    );
+    // The reminder planner listens from the start of the app.
+    c.listen(remindersProvider, (_, _) {});
+    await c.read(remindersProvider.future);
+    expect(c.read(goalsProvider).value, isEmpty);
+
+    c.read(onboardingProvider.notifier).finish();
+    await settle();
+    await c.read(goalsProvider.future);
+    await c.read(remindersProvider.future);
+    expect(c.read(goalsProvider).value!.keys, {quranGoalKey, hadithGoalKey});
+    expect(c.read(remindersProvider).value!['']!.single.prayer, 'fajr');
+  });
 
   Future<UserGoal> goal(ProviderContainer c, String kind) async {
     final db = c.read(userDbProvider);

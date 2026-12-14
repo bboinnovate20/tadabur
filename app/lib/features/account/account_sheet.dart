@@ -21,18 +21,9 @@ Future<void> showAccountSheet(BuildContext context, WidgetRef ref) {
     context: context,
     title: signedIn ? l.accountTitle : l.accountKeepTitle,
     action: signedIn ? l.readerDone : null,
+    fit: true,
     builder: (_) => signedIn ? const _Account() : const _SignIn(),
   );
-}
-
-/// After onboarding, once: offers to sign in (Not now keeps everything on
-/// the phone; sign-in stays one tap away on Home).
-void offerSignInOnce(BuildContext context, WidgetRef ref) {
-  if (!syncConfigured || ref.read(accountProvider).signedIn) return;
-  final prefs = ref.read(sharedPreferencesProvider);
-  if (prefs.getBool(AccountNotifier.offeredKey) ?? false) return;
-  unawaited(prefs.setBool(AccountNotifier.offeredKey, true));
-  unawaited(showAccountSheet(context, ref));
 }
 
 /// Why the sync sheet opens: the first goal set, or the first bookmark.
@@ -42,8 +33,8 @@ enum SyncNudge { goals, bookmarks, athar, week }
 final syncNudgesProvider = Provider<bool>((_) => true);
 
 /// Signed out, the first time a goal is set, a bookmark saved or a habit
-/// moved to Athar, and on Home at most once a week: says it is only on this
-/// phone and offers sign-in. Returns false when it wasn't shown.
+/// moved to Athar, and on Home at most once a week: offers sign-in (a bookmark
+/// opens [showAccountSheet], the others say it is only on this phone). Returns false when it wasn't shown.
 Future<bool> offerSyncOnce(
   BuildContext context,
   WidgetRef ref,
@@ -52,6 +43,8 @@ Future<bool> offerSyncOnce(
   if (!ref.read(syncNudgesProvider) || ref.read(accountProvider).signedIn) {
     return false;
   }
+  // Without sign-in in this build, the bookmark's own note shows instead.
+  if (why == SyncNudge.bookmarks && !syncConfigured) return false;
   final prefs = ref.read(sharedPreferencesProvider);
   final key = 'sync.nudged.${why.name}';
   if (why == SyncNudge.week) {
@@ -64,7 +57,9 @@ Future<bool> offerSyncOnce(
     await prefs.setBool(key, true);
   }
   if (!context.mounted) return false;
-  await showSyncSheet(context, why);
+  await (why == SyncNudge.bookmarks
+      ? showAccountSheet(context, ref)
+      : showSyncSheet(context, why));
   return true;
 }
 
@@ -170,8 +165,9 @@ class _SyncSheetState extends ConsumerState<_SyncSheet> {
           Text(
             switch (widget.why) {
               SyncNudge.goals => l.syncNudgeGoals,
-              SyncNudge.bookmarks => l.syncNudgeBookmarks,
-              SyncNudge.athar || SyncNudge.week => l.syncNudgeAll,
+              SyncNudge.bookmarks ||
+              SyncNudge.athar ||
+              SyncNudge.week => l.syncNudgeAll,
             },
             textAlign: TextAlign.center,
             style: t.text.bodyL.copyWith(color: c.muted),
@@ -232,9 +228,9 @@ class _SignInState extends ConsumerState<_SignIn> {
     final l = AppLocalizations.of(context);
     return Padding(
       padding: EdgeInsets.fromLTRB(
-        24,
+        20,
         0,
-        24,
+        20,
         MediaQuery.viewPaddingOf(context).bottom + 20,
       ),
       child: Column(

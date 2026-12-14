@@ -2631,9 +2631,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get syncNudgeGoals => 'Sign in to keep your goals in sync.';
 
   @override
-  String get syncNudgeBookmarks => 'Sign in to keep your bookmarks in sync.';
-
-  @override
   String get syncNudgeClose => 'Close';
 
   @override

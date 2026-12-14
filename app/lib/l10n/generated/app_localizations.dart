@@ -4090,12 +4090,6 @@ abstract class AppLocalizations {
   /// **'Sign in to keep your goals in sync.'**
   String get syncNudgeGoals;
 
-  /// No description provided for @syncNudgeBookmarks.
-  ///
-  /// In en, this message translates to:
-  /// **'Sign in to keep your bookmarks in sync.'**
-  String get syncNudgeBookmarks;
-
   /// No description provided for @syncNudgeClose.
   ///
   /// In en, this message translates to:

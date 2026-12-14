@@ -28,9 +28,12 @@ final remindersProvider = StreamProvider<Map<String, List<GoalReminder>>>((
   final db = ref.watch(userDbProvider);
   final prefs = ref.read(sharedPreferencesProvider);
   const seeded = 'reminders.seeded';
+  // Watched: the reminder planner reads this during onboarding already, and
+  // the answers are only final when onboarding ends.
+  final completed = ref.watch(onboardingProvider.select((a) => a.completed));
   if (prefs.getBool(seeded) != true) {
     final a = ref.read(onboardingProvider);
-    if (a.completed) {
+    if (completed) {
       // The reminders chosen in onboarding become the general times.
       final times = <ReminderTime>[
         if (a.remindersWanted && a.reminderMode == ReminderMode.afterPrayers)

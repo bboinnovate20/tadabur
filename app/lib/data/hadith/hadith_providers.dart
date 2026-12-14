@@ -5,6 +5,7 @@ import '../../features/search/quran_search.dart'
     show isStopWord, normaliseArabic;
 
 import '../packs/pack_providers.dart';
+import 'dua_text.dart';
 import 'hadith_pack_db.dart';
 
 export 'hadith_pack_db.dart'
@@ -105,17 +106,34 @@ final dailyOccasionsProvider = FutureProvider<List<DailyOccasionData>>(
   (ref) => _orEmpty(_db(ref).dailyOccasions().get()),
 );
 
-final dailyOfOccasionProvider = FutureProvider.family<List<DailyDuaData>, int>(
-  (ref, occasion) => _orEmpty(_db(ref).dailyOfOccasion(occasion).get()),
+DailyDuaData _flow(DailyDuaData d) => d.copyWith(
+  translit: flowDua(d.translit),
+  translation: flowDua(d.translation),
 );
 
-final dailyDuaProvider = FutureProvider.family<DailyDuaData?, String>(
-  (ref, n) async =>
-      (await _orEmpty(_db(ref).dailyDuaById(n).get())).firstOrNull,
+final dailyOfOccasionProvider = FutureProvider.family<List<DailyDuaData>, int>(
+  (ref, occasion) async => [
+    for (final d in await _orEmpty(_db(ref).dailyOfOccasion(occasion).get()))
+      _flow(d),
+  ],
 );
+
+final dailyDuaProvider = FutureProvider.family<DailyDuaData?, String>((
+  ref,
+  n,
+) async {
+  final d = (await _orEmpty(_db(ref).dailyDuaById(n).get())).firstOrNull;
+  return d == null ? null : _flow(d);
+});
 
 final dailyPartsProvider = FutureProvider.family<List<DailyPartData>, String>(
-  (ref, n) => _orEmpty(_db(ref).dailyParts(n).get()),
+  (ref, n) async => [
+    for (final p in await _orEmpty(_db(ref).dailyParts(n).get()))
+      if (p.text$ case final text?)
+        p.copyWith(text$: Value(flowDuaArabic(text)))
+      else
+        p,
+  ],
 );
 
 /// Hadith duas that are in Hisn al-Muslim: dua id → Hisn's translation.
@@ -123,7 +141,16 @@ final dailyLinksProvider = FutureProvider<Map<String, DailyLinksResult>>((
   ref,
 ) async {
   final rows = await _orEmpty(_db(ref).dailyLinks().get());
-  return {for (final r in rows) r.duaId: r};
+  return {
+    for (final r in rows)
+      r.duaId: DailyLinksResult(
+        duaId: r.duaId,
+        n: r.n,
+        translit: flowDua(r.translit),
+        translation: flowDua(r.translation),
+        reference: r.reference,
+      ),
+  };
 });
 
 /// Everything the dua picker searches, loaded once.
@@ -137,7 +164,15 @@ final duaPickListProvider = FutureProvider<List<DuaPickListResult>>(
 );
 
 final dailyPickListProvider = FutureProvider<List<DailyPickListResult>>(
-  (ref) => _orEmpty(_db(ref).dailyPickList().get()),
+  (ref) async => [
+    for (final r in await _orEmpty(_db(ref).dailyPickList().get()))
+      DailyPickListResult(
+        n: r.n,
+        translation: flowDua(r.translation),
+        occasion: r.occasion,
+        own: r.own,
+      ),
+  ],
 );
 
 final dailyOccasionOfProvider =
